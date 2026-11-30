@@ -2,9 +2,9 @@
 Engines.Keyoapp {
 	id = "KEI_ENSIRENSCANS",
 	name = "Siren Scans",
-	baseUrl = "https://sirenscans.com",
+	baseUrl = "https://sirenscans.net",
 	lang = "en",
-	version = 3,
+	version = 4,
 	nsfw = false,
 	extension = "kei.en.sirenscans",
 	v2 = true,

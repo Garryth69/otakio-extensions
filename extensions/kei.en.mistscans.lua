@@ -2,9 +2,9 @@
 Engines.Keyoapp {
 	id = "KEI_ENMISTSCANS",
 	name = "Mist Scans",
-	baseUrl = "https://mistscans.org",
+	baseUrl = "https://mistscans.to",
 	lang = "en",
-	version = 3,
+	version = 4,
 	nsfw = false,
 	extension = "kei.en.mistscans",
 	v2 = true,

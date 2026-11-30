@@ -10,13 +10,14 @@
 "status": "ok"
 },
 "kei.all.allporncomicsco": {
-"chapters": 0,
+"chapters": 160,
 "checked": "2026-11-30",
+"image": "ok",
 "lastOk": "2026-11-30",
-"pages": 0,
+"pages": 4,
 "popular": 20,
-"sample": "🇺🇸",
-"status": "partial"
+"sample": "The Hole is Open [Kimtuk]",
+"status": "ok"
 },
 "kei.all.comicsvalley": {
 "chapters": 120,
@@ -119,14 +120,14 @@
 "status": "ok"
 },
 "kei.en.aquamanga": {
-"chapters": 0,
+"chapters": 113,
 "checked": "2026-11-30",
-"deadSince": "2026-11-20",
-"lastOk": "2026-11-19",
-"pages": 0,
-"popular": 0,
-"site": "up",
-"status": "dead"
+"image": "ok",
+"lastOk": "2026-11-30",
+"pages": 19,
+"popular": 14,
+"sample": "A Dragonslayer’s Peerless Regression",
+"status": "ok"
 },
 "kei.en.arenascans": {
 "chapters": 137,
@@ -852,13 +853,14 @@
 "status": "ok"
 },
 "kei.en.mangaforfreecom": {
-"chapters": 0,
+"chapters": 352,
 "checked": "2026-11-30",
+"image": "ok",
 "lastOk": "2026-11-30",
-"pages": 0,
+"pages": 83,
 "popular": 20,
 "sample": "Secret Class",
-"status": "partial"
+"status": "ok"
 },
 "kei.en.mangagg": {
 "chapters": 0,
@@ -1177,15 +1179,14 @@
 "status": "dead"
 },
 "kei.en.mistscans": {
-"chapters": 0,
+"chapters": 31,
 "checked": "2026-11-30",
-"cloudflare": true,
-"deadSince": "2026-11-18",
-"lastOk": "2026-11-17",
-"pages": 0,
-"popular": 0,
-"site": "cloudflare",
-"status": "dead"
+"image": "avif",
+"lastOk": "2026-11-30",
+"pages": 5,
+"popular": 20,
+"sample": "Giantess Partner: An Infinite Link With a World-Destroying Beauty",
+"status": "ok"
 },
 "kei.en.murimscan": {
 "blocked": true,
@@ -1544,13 +1545,14 @@
 "status": "dead"
 },
 "kei.en.sirenscans": {
-"chapters": 0,
+"chapters": 55,
 "checked": "2026-11-30",
+"image": "avif",
 "lastOk": "2026-11-30",
-"pages": 0,
+"pages": 9,
 "popular": 19,
 "sample": "Why You Don't Know It's a Girl?",
-"status": "partial"
+"status": "ok"
 },
 "kei.en.sleepytranslations": {
 "chapters": 63,

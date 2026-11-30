@@ -4,8 +4,8 @@ Engines.Madara {
 	name = "Mangaforfree.com",
 	baseUrl = "https://mangaforfree.com",
 	lang = "en",
-	version = 3,
+	version = 4,
 	nsfw = true,
 	extension = "kei.en.mangaforfreecom",
-	chapterMode = "AdminAjax",
+	chapterMode = "MangaAjaxPaginated",
 }

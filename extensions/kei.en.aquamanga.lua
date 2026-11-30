@@ -2,9 +2,9 @@
 Engines.Madara {
 	id = "KEI_ENAQUAMANGA",
 	name = "Aqua Manga",
-	baseUrl = "https://aquareader.org",
+	baseUrl = "https://aquamanga.io",
 	lang = "en",
-	version = 17,
+	version = 18,
 	nsfw = false,
 	extension = "kei.en.aquamanga",
 	archiveSelector = ".aqua-archive-card",

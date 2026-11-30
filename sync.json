@@ -1,39 +1,73 @@
 {
- "date": "2026-11-23",
+ "date": "2026-11-30",
  "moved": [
   {
-   "id": "kei.pt.fleurblanche",
-   "to": "https://squadxfbs.com"
+   "id": "kei.en.aquamanga",
+   "to": "https://aquamanga.io"
+  },
+  {
+   "id": "kei.en.mistscans",
+   "to": "https://mistscans.to"
+  },
+  {
+   "id": "kei.en.sirenscans",
+   "to": "https://sirenscans.net"
   }
  ],
- "removed": [
+ "removed": [],
+ "held": [
   {
-   "id": "kei.en.hadesscans",
+   "id": "kei.all.comicsvalley",
    "reason": "removed upstream"
   },
   {
-   "id": "kei.es.mangaromance",
+   "id": "kei.en.gingertoon",
    "reason": "removed upstream"
   },
   {
-   "id": "kei.ja.mangagun",
+   "id": "kei.en.manhuazonghe",
+   "reason": "removed upstream"
+  },
+  {
+   "id": "kei.en.manhwamanhua",
+   "reason": "removed upstream"
+  },
+  {
+   "id": "kei.en.manhwanex",
+   "reason": "removed upstream"
+  },
+  {
+   "id": "kei.en.topmanhuanet",
+   "reason": "removed upstream"
+  },
+  {
+   "id": "kei.fr.histoiredhentai",
+   "reason": "removed upstream"
+  },
+  {
+   "id": "kei.fr.sushiscanfr",
+   "reason": "removed upstream"
+  },
+  {
+   "id": "kei.fr.yaoiscan",
    "reason": "removed upstream"
   }
  ],
- "held": [],
  "deferred": [],
- "added": [
+ "kept": [],
+ "added": [],
+ "updated": [
   {
-   "id": "kei.en.noveldex",
-   "name": "NovelDex",
-   "lang": "en",
-   "baseUrl": "https://noveldex.io"
+   "id": "kei.all.allporncomicsco",
+   "name": "AllPornComics.co",
+   "from": "partial",
+   "to": "ok"
   },
   {
-   "id": "kei.ja.nihonkuni",
-   "name": "NihonKuni",
-   "lang": "ja",
-   "baseUrl": "https://nihonkuni.com"
+   "id": "kei.en.mangaforfreecom",
+   "name": "Mangaforfree.com",
+   "from": "partial",
+   "to": "ok"
   }
  ]
 }

@@ -15,10 +15,11 @@ Status:
 ## Multi-language
 
 <details>
-<summary>10 sources, 8 working</summary>
+<summary>10 sources, 9 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
+| AllPornComics.co | allporncomics.co | 🟢 works | keiyoushi theme | yes |
 | Comics Kingdom | wp.comicskingdom.com | 🟢 works | native (Otakio) |  |
 | Comics Valley | comicsvalley.com | 🟢 works | keiyoushi theme | yes |
 | Grabber Zone | grabber.zone | 🟢 works | keiyoushi theme |  |
@@ -27,7 +28,6 @@ Status:
 | MangaDex | mangadex.org | 🟢 works | native (Otakio) |  |
 | nHentai Yaoi | nhentaiyaoi.com | 🟢 works | keiyoushi theme | yes |
 | Webtoons | www.webtoons.com | 🟢 works | native (Otakio) |  |
-| AllPornComics.co | allporncomics.co | 🟡 partial | keiyoushi theme | yes |
 | Manhwa-raw | manhwa-raw.com | 🔴 down | keiyoushi theme | yes |
 
 </details>
@@ -35,7 +35,7 @@ Status:
 ## English
 
 <details>
-<summary>195 sources, 151 working</summary>
+<summary>195 sources, 155 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -45,6 +45,7 @@ Status:
 | AllPornComic | allporncomic.com | 🟢 works | keiyoushi theme | yes |
 | AllPornComic.io | allporncomic.io | 🟢 works | keiyoushi theme | yes |
 | AP Comics | apcomics.org | 🟢 works | keiyoushi theme | yes |
+| Aqua Manga | aquamanga.io | 🟢 works | keiyoushi theme |  |
 | Arena Scans | arenascan.com | 🟢 works | keiyoushi theme |  |
 | Art Lapsa | artlapsa.com | 🟢 works | keiyoushi theme |  |
 | AsmHentai | asmhentai.com | 🟢 works | native (Otakio) | yes |
@@ -111,6 +112,7 @@ Status:
 | Manga Eclipse | mangaeclipse.com | 🟢 works | keiyoushi theme |  |
 | Manga Trend | mangatrend.org | 🟢 works | keiyoushi theme |  |
 | Manga18Free | manga18free.com | 🟢 works | keiyoushi theme | yes |
+| Mangaforfree.com | mangaforfree.com | 🟢 works | keiyoushi theme | yes |
 | MangaHot | mangahot.org | 🟢 works | keiyoushi theme | yes |
 | MangaK | mangak.io | 🟢 works | keiyoushi theme |  |
 | Mangakakalot | www.mangakakalove.com | 🟢 works | native (Otakio) |  |
@@ -138,6 +140,7 @@ Status:
 | ManhwaOnline | manhwaonline.org | 🟢 works | keiyoushi theme |  |
 | Manhwatop | manhwatop.com | 🟢 works | keiyoushi theme |  |
 | ManhwaUS | manhwaus.net | 🟢 works | keiyoushi theme | yes |
+| Mist Scans | mistscans.to | 🟢 works | keiyoushi theme |  |
 | Multporn | multporn.net | 🟢 works | native (Otakio) | yes |
 | MyHentaiGallery | myhentaigallery.com | 🟢 works | native (Otakio) | yes |
 | MyReadingComic | myreadingcomic.com | 🟢 works | keiyoushi theme | yes |
@@ -170,6 +173,7 @@ Status:
 | Scythe Scans | scythescans.com | 🟢 works | keiyoushi theme |  |
 | Seinagi | reader.seinagi.org.es | 🟢 works | keiyoushi theme |  |
 | SeraphicDeviltry | seraphic-deviltry.com | 🟢 works | keiyoushi theme | yes |
+| Siren Scans | sirenscans.net | 🟢 works | keiyoushi theme |  |
 | Sleepy Translations | sleepytranslations.com | 🟢 works | keiyoushi theme |  |
 | Thunder Scans | en-thunderscans.com | 🟢 works | keiyoushi theme |  |
 | TimelessToons | timelesstoons.org | 🟢 works | keiyoushi theme |  |
@@ -194,17 +198,14 @@ Status:
 | KaliScan.org (unoriginal) | kaliscan.org | 🟡 partial | keiyoushi theme |  |
 | MadaraDex | madaradex.org | 🟡 partial | keiyoushi theme |  |
 | Manga 18x | manga18x.net | 🟡 partial | keiyoushi theme | yes |
-| Mangaforfree.com | mangaforfree.com | 🟡 partial | keiyoushi theme | yes |
 | Manhwa Comics | manhwacomics.com | 🟡 partial | keiyoushi theme | yes |
 | Manhwa Toon | www.manhwatoon.me | 🟡 partial | keiyoushi theme |  |
 | MurimScan | www.murimscans.site | 🟡 partial | keiyoushi theme |  |
 | Read Black Clover Manga Online | ww10.readblackclover.com | 🟡 partial | keiyoushi theme |  |
 | Read Tokyo Ghoul Re & Tokyo Ghoul Manga Online | ww12.tokyoghoulre.com | 🟡 partial | keiyoushi theme |  |
 | Rose Squad Scans | rosesquadscans.aishiteru.org | 🟡 partial | keiyoushi theme | yes |
-| Siren Scans | sirenscans.com | 🟡 partial | keiyoushi theme |  |
 | TopManhua.net | topmanhua.net | 🟡 partial | keiyoushi theme |  |
 | Zinmanga | mangazin.org | 🟡 partial | keiyoushi theme |  |
-| Aqua Manga | aquareader.org | 🔴 down | keiyoushi theme |  |
 | Borat Scans | boratscans.com | 🔴 down | keiyoushi theme |  |
 | BrainRotComics | brainrotcomics.com | 🔴 down | keiyoushi theme |  |
 | Comic Asura | comicasura.net | 🔴 down | keiyoushi theme |  |
@@ -224,7 +225,6 @@ Status:
 | ManhwaManhua | manhwamanhua.com | 🔴 down | keiyoushi theme | yes |
 | ManhwaNex | manhwanex.com | 🔴 down | keiyoushi theme |  |
 | MeiToon | meitoon.org | 🔴 down | keiyoushi theme |  |
-| Mist Scans | mistscans.org | 🔴 down | keiyoushi theme |  |
 | NovelCrow | novelcrow.com | 🔴 down | keiyoushi theme | yes |
 | Rage Scans | ragescans.com | 🔴 down | keiyoushi theme |  |
 | Raven Scans | ravenscans.org | 🔴 down | keiyoushi theme |  |
