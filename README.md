@@ -31,7 +31,7 @@ tab offers it with one click.
 | Language | Sources | 🟢 working |
 |---|---:|---:|
 | [Multi-language](SOURCES.md#multi-language) | 10 | 9 |
-| [English](SOURCES.md#english) | 195 | 152 |
+| [English](SOURCES.md#english) | 195 | 150 |
 | [Portuguese (Brazil)](SOURCES.md#portuguese-brazil) | 45 | 33 |
 | [Spanish](SOURCES.md#spanish) | 55 | 38 |
 | [French](SOURCES.md#french) | 17 | 8 |
@@ -39,7 +39,7 @@ tab offers it with one click.
 | [Russian](SOURCES.md#russian) | 14 | 6 |
 | [Japanese](SOURCES.md#japanese) | 9 | 8 |
 | [Chinese](SOURCES.md#chinese) | 5 | 3 |
-| **Total** | **363** | **267** |
+| **Total** | **363** | **265** |
 
 **[Full list of sources, with site, status and type → SOURCES.md](SOURCES.md)**
 

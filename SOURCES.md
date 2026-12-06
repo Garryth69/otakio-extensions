@@ -1,7 +1,7 @@
 # Sources
 
 Every source in the [Otakio extension repository](README.md), by language. Working sources come first.
-Last automated check: 2026-12-05.
+Last automated check: 2026-12-06.
 
 Status:
 - **🟢 works:** listing, chapters and pages tested;
@@ -35,12 +35,11 @@ Status:
 ## English
 
 <details>
-<summary>195 sources, 152 working</summary>
+<summary>195 sources, 150 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
 | 4PornComic | 4porncomic.com | 🟢 works | keiyoushi theme | yes |
-| 9Hentai | 9hentai.so | 🟢 works | native (Otakio) | yes |
 | Akaza Scans | akazascans.org | 🟢 works | keiyoushi theme |  |
 | AllPornComic | allporncomic.com | 🟢 works | keiyoushi theme | yes |
 | AllPornComic.io | allporncomic.io | 🟢 works | keiyoushi theme | yes |
@@ -101,7 +100,6 @@ Status:
 | Kun Manga Online | www.kunmanga.online | 🟢 works | keiyoushi theme |  |
 | Lagoon Scans | lagoonscans.com | 🟢 works | keiyoushi theme |  |
 | LHTranslation | lhtranslation.net | 🟢 works | keiyoushi theme |  |
-| Lily Manga | lilymanga.net | 🟢 works | keiyoushi theme |  |
 | Lovesjane Scans | lovesjane.site | 🟢 works | keiyoushi theme |  |
 | Lua Scans | luacomic.org | 🟢 works | keiyoushi theme |  |
 | Luna Toons | lunatoons.net | 🟢 works | keiyoushi theme |  |
@@ -191,6 +189,7 @@ Status:
 | YaoiScan (Unoriginal) | yaoiscan.me | 🟢 works | keiyoushi theme |  |
 | Zazamanga | www.zazamanga.com | 🟢 works | keiyoushi theme |  |
 | Zinmanga.net | www.zinmanga.net | 🟢 works | keiyoushi theme |  |
+| 9Hentai | 9hentai.so | 🟡 partial | native (Otakio) | yes |
 | Genz Toons | genztoons.org | 🟡 partial | keiyoushi theme |  |
 | Jinmangas | mangafree.info | 🟡 partial | keiyoushi theme |  |
 | KaliScan.org (unoriginal) | kaliscan.org | 🟡 partial | keiyoushi theme |  |
@@ -217,6 +216,7 @@ Status:
 | Grim Scans | grimscans.com | 🔴 down | keiyoushi theme |  |
 | Kaizen Scan | kaizenscan.com | 🔴 down | keiyoushi theme | yes |
 | Lgbtics | lgbtics.com | 🔴 down | keiyoushi theme | yes |
+| Lily Manga | lilymanga.net | 🔴 down | keiyoushi theme |  |
 | Manhua Zonghe | www.manhuazonghe.com | 🔴 down | keiyoushi theme | yes |
 | ManhuaUS | manhuaus.com | 🔴 down | keiyoushi theme |  |
 | Manhwa18.today | www.manhwa18.today | 🔴 down | keiyoushi theme | yes |
