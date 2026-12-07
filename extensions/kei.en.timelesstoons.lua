@@ -2,9 +2,9 @@
 Engines.Keyoapp {
 	id = "KEI_ENTIMELESSTOONS",
 	name = "TimelessToons",
-	baseUrl = "https://timelesstoons.org",
+	baseUrl = "https://timelesstoons.net",
 	lang = "en",
-	version = 2,
+	version = 3,
 	nsfw = false,
 	extension = "kei.en.timelesstoons",
 	latestUpdatesSelector = "div.grid > div.group.latest-poster",

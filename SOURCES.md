@@ -9,7 +9,7 @@ Status:
 - **🔴 down:** the site doesn't answer or blocks readers;
 - **⚪ untested.**
 
-**Languages:** [Multi-language](#multi-language) (10) · [English](#english) (195) · [Portuguese (Brazil)](#portuguese-brazil) (45) · [Spanish](#spanish) (55) · [French](#french) (17) · [Italian](#italian) (13) · [Russian](#russian) (14) · [Japanese](#japanese) (9) · [Chinese](#chinese) (5)
+**Languages:** [Multi-language](#multi-language) (10) · [English](#english) (196) · [Portuguese (Brazil)](#portuguese-brazil) (45) · [Spanish](#spanish) (55) · [French](#french) (17) · [Italian](#italian) (13) · [Russian](#russian) (14) · [Japanese](#japanese) (9) · [Chinese](#chinese) (5)
 
 
 ## Multi-language
@@ -35,7 +35,7 @@ Status:
 ## English
 
 <details>
-<summary>195 sources, 150 working</summary>
+<summary>196 sources, 151 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -71,6 +71,7 @@ Status:
 | GakaMangas | gakamangas.com | 🟢 works | keiyoushi theme |  |
 | GalaxyDegenScans | gdscans.com | 🟢 works | keiyoushi theme |  |
 | GEDE Comix | gedecomix.com | 🟢 works | keiyoushi theme | yes |
+| Genz Toons | genztoons.net | 🟢 works | keiyoushi theme |  |
 | Guya | guya.cubari.moe | 🟢 works | keiyoushi theme |  |
 | Hachirumi | hachirumi.com | 🟢 works | keiyoushi theme |  |
 | Hentai Desi | hentaidesi.com | 🟢 works | keiyoushi theme | yes |
@@ -172,7 +173,7 @@ Status:
 | Siren Scans | sirenscans.net | 🟢 works | keiyoushi theme |  |
 | Sleepy Translations | sleepytranslations.com | 🟢 works | keiyoushi theme |  |
 | Thunder Scans | en-thunderscans.com | 🟢 works | keiyoushi theme |  |
-| TimelessToons | timelesstoons.org | 🟢 works | keiyoushi theme |  |
+| TimelessToons | timelesstoons.net | 🟢 works | keiyoushi theme |  |
 | ToonGod (Unoriginal) | toongod.cc | 🟢 works | keiyoushi theme |  |
 | Toonily | toonily.com | 🟢 works | keiyoushi theme |  |
 | Toonily.me | toontop.io | 🟢 works | keiyoushi theme | yes |
@@ -347,7 +348,7 @@ Status:
 | Bega Translation | begatranslation.com | 🔴 down | keiyoushi theme |  |
 | Bloom Scans | bloomscans.com | 🔴 down | keiyoushi theme |  |
 | BokugenTranslation | bokugents.com | 🔴 down | keiyoushi theme |  |
-| HOMOcdrs | homocdrscan.blogspot.com | 🔴 down | keiyoushi theme |  |
+| HOMOcdrs | hmcdrscan.site | 🔴 down | keiyoushi theme |  |
 | InfraFandub | infrafandub.com | 🔴 down | keiyoushi theme |  |
 | Mangas No Sekai | mangasnosekai.com | 🔴 down | keiyoushi theme |  |
 | Manhwa-Latino | manhwa-latino.com | 🔴 down | keiyoushi theme |  |
@@ -461,6 +462,6 @@ Status:
 | 咚漫 (Dongman Manhua) | www.dongmanmanhua.cn | 🟢 works | native (Otakio) |  |
 | 崩坏3 (Honkai Impact 3rd) | comic.bh3.com | 🟢 works | native (Otakio) |  |
 | 瓜子漫画 (Guazi Manhua) | www.guazimanhua.com | 🟡 partial | native (Otakio) |  |
-| 巴卡漫画 | bakamh.com | 🔴 down | keiyoushi theme | yes |
+| 巴卡漫画 | miwumh.com | 🔴 down | keiyoushi theme | yes |
 
 </details>

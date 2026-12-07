@@ -1,17 +1,17 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-07",
  "moved": [
   {
-   "id": "kei.en.aquamanga",
-   "to": "https://aquamanga.io"
+   "id": "kei.en.timelesstoons",
+   "to": "https://timelesstoons.net"
   },
   {
-   "id": "kei.en.mistscans",
-   "to": "https://mistscans.to"
+   "id": "kei.zh.bakamh",
+   "to": "https://miwumh.com"
   },
   {
-   "id": "kei.en.sirenscans",
-   "to": "https://sirenscans.net"
+   "id": "kei.es.homocdrs",
+   "to": "https://hmcdrscan.site"
   }
  ],
  "removed": [],
@@ -37,7 +37,15 @@
    "reason": "removed upstream"
   },
   {
+   "id": "kei.en.suryascans",
+   "reason": "removed upstream"
+  },
+  {
    "id": "kei.en.topmanhuanet",
+   "reason": "removed upstream"
+  },
+  {
+   "id": "kei.en.zinmanga",
    "reason": "removed upstream"
   },
   {
@@ -55,19 +63,13 @@
  ],
  "deferred": [],
  "kept": [],
- "added": [],
- "updated": [
+ "added": [
   {
-   "id": "kei.all.allporncomicsco",
-   "name": "AllPornComics.co",
-   "from": "partial",
-   "to": "ok"
-  },
-  {
-   "id": "kei.en.mangaforfreecom",
-   "name": "Mangaforfree.com",
-   "from": "partial",
-   "to": "ok"
+   "id": "kei.en.genztoons",
+   "name": "Genz Toons",
+   "lang": "en",
+   "baseUrl": "https://genztoons.net"
   }
- ]
+ ],
+ "updated": []
 }
