@@ -1,7 +1,7 @@
 # Sources
 
 Every source in the [Otakio extension repository](README.md), by language. Working sources come first.
-Last automated check: 2026-12-07.
+Last automated check: 2026-12-08.
 
 Status:
 - **🟢 works:** listing, chapters and pages tested;
@@ -192,6 +192,7 @@ Status:
 | Zinmanga.net | www.zinmanga.net | 🟢 works | keiyoushi theme |  |
 | 9Hentai | 9hentai.so | 🟡 partial | native (Otakio) | yes |
 | Genz Toons | genztoons.org | 🟡 partial | keiyoushi theme |  |
+| Gourmet Scans | gourmetsupremacy.com | 🟡 partial | keiyoushi theme |  |
 | Jinmangas | mangafree.info | 🟡 partial | keiyoushi theme |  |
 | KaliScan.org (unoriginal) | kaliscan.org | 🟡 partial | keiyoushi theme |  |
 | LinkManga | linkmanga.com | 🟡 partial | yuzono theme |  |
@@ -213,7 +214,6 @@ Status:
 | DragonTea | dragontea.ink | 🔴 down | keiyoushi theme |  |
 | Ero18x | ero18x.com | 🔴 down | keiyoushi theme | yes |
 | GingeRTooN | gingertoon.com | 🔴 down | keiyoushi theme | yes |
-| Gourmet Scans | gourmetsupremacy.com | 🔴 down | keiyoushi theme |  |
 | Grim Scans | grimscans.com | 🔴 down | keiyoushi theme |  |
 | Kaizen Scan | kaizenscan.com | 🔴 down | keiyoushi theme | yes |
 | Lgbtics | lgbtics.com | 🔴 down | keiyoushi theme | yes |
