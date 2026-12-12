@@ -33,13 +33,13 @@ tab offers it with one click.
 | [Multi-language](SOURCES.md#multi-language) | 10 | 8 |
 | [English](SOURCES.md#english) | 196 | 147 |
 | [Portuguese (Brazil)](SOURCES.md#portuguese-brazil) | 45 | 34 |
-| [Spanish](SOURCES.md#spanish) | 55 | 38 |
+| [Spanish](SOURCES.md#spanish) | 55 | 39 |
 | [French](SOURCES.md#french) | 17 | 8 |
 | [Italian](SOURCES.md#italian) | 13 | 10 |
 | [Russian](SOURCES.md#russian) | 14 | 6 |
 | [Japanese](SOURCES.md#japanese) | 9 | 8 |
 | [Chinese](SOURCES.md#chinese) | 5 | 3 |
-| **Total** | **364** | **262** |
+| **Total** | **364** | **263** |
 
 **[Full list of sources, with site, status and type → SOURCES.md](SOURCES.md)**
 
