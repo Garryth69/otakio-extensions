@@ -2,9 +2,9 @@
 Engines.Madara {
 	id = "KEI_ENYAOIHUB",
 	name = "Yaoihub",
-	baseUrl = "https://yaoihub.org",
+	baseUrl = "https://yaoihub.io",
 	lang = "en",
-	version = 4,
+	version = 5,
 	nsfw = true,
 	extension = "kei.en.yaoihub",
 	chapterMode = "MangaAjax",

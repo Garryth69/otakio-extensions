@@ -98,7 +98,7 @@ Status:
 | KokoMangas | kokomangas.com | 🟢 works | keiyoushi theme |  |
 | KSGroupScans | ksgroupscans.com | 🟢 works | keiyoushi theme |  |
 | Kun Manga Online | www.kunmanga.online | 🟢 works | keiyoushi theme |  |
-| Lagoon Scans | lagoonscans.com | 🟢 works | keiyoushi theme |  |
+| Lagoon Scans | lagoonscans.net | 🟢 works | keiyoushi theme |  |
 | LHTranslation | lhtranslation.net | 🟢 works | keiyoushi theme |  |
 | Lily Manga | lilymanga.net | 🟢 works | keiyoushi theme |  |
 | Lovesjane Scans | lovesjane.site | 🟢 works | keiyoushi theme |  |
@@ -232,7 +232,7 @@ Status:
 | WebtoonXYZ | www.webtoon.xyz | 🔴 down | keiyoushi theme |  |
 | Wildtoon | wildtoon.com | 🔴 down | keiyoushi theme | yes |
 | WuxiaWorld | wuxiaworld.site | 🔴 down | keiyoushi theme |  |
-| Yaoihub | yaoihub.org | 🔴 down | keiyoushi theme | yes |
+| Yaoihub | yaoihub.io | 🔴 down | keiyoushi theme | yes |
 | YaoiScan | yaoiscan.com | 🔴 down | keiyoushi theme |  |
 | Zinmanga | mangazin.org | 🔴 down | keiyoushi theme |  |
 
@@ -361,7 +361,7 @@ Status:
 ## French
 
 <details>
-<summary>17 sources, 8 working</summary>
+<summary>17 sources, 9 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -370,6 +370,7 @@ Status:
 | Hentai-Scantrad | hentai-scantrad.org | 🟢 works | keiyoushi theme | yes |
 | Lelmanga | www.lelmanga.com | 🟢 works | keiyoushi theme |  |
 | Manga-Corporation | manga-corporation.com | 🟢 works | keiyoushi theme |  |
+| Manga-Scantrad | manga-scantrad.com | 🟢 works | keiyoushi theme |  |
 | MangaHub.fr | mangahub.fr | 🟢 works | keiyoushi theme |  |
 | Scantrad Union | scantrad-union.com | 🟢 works | native (Otakio) |  |
 | Sushi-Scan | sushiscan.net | 🟢 works | keiyoushi theme |  |
@@ -378,7 +379,6 @@ Status:
 | Blue Solo | bluesolo.org | 🔴 down | keiyoushi theme |  |
 | HistoireDHentai | hhentai.fr | 🔴 down | keiyoushi theme | yes |
 | Ma Brute | mabrute.com | 🔴 down | keiyoushi theme | yes |
-| Manga-Scantrad | manga-scantrad.io | 🔴 down | keiyoushi theme |  |
 | Sushiscan.fr | sushiscan.fr | 🔴 down | keiyoushi theme |  |
 | Toon FR | toonfr.com | 🔴 down | keiyoushi theme | yes |
 | YaoiScan | yaoiscan.fr | 🔴 down | keiyoushi theme | yes |
@@ -417,7 +417,7 @@ Status:
 |---|---|---|---|:---:|
 | AComics | acomics.ru | 🟢 works | native (Otakio) |  |
 | Desu | desu.uno | 🟢 works | native (Otakio) |  |
-| ReadManga | b.zazaza.me | 🟢 works | keiyoushi theme |  |
+| ReadManga | a.zazaza.me | 🟢 works | keiyoushi theme |  |
 | SeiManga | 1.seimanga.me | 🟢 works | keiyoushi theme |  |
 | SelfManga | 1.selfmanga.live | 🟢 works | keiyoushi theme |  |
 | Usagi | web.usagi.one | 🟢 works | keiyoushi theme |  |

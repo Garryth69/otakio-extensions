@@ -1,17 +1,21 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-14",
  "moved": [
   {
-   "id": "kei.en.timelesstoons",
-   "to": "https://timelesstoons.net"
+   "id": "kei.en.lagoonscans",
+   "to": "https://lagoonscans.net"
   },
   {
-   "id": "kei.zh.bakamh",
-   "to": "https://miwumh.com"
+   "id": "kei.en.yaoihub",
+   "to": "https://yaoihub.io"
   },
   {
-   "id": "kei.es.homocdrs",
-   "to": "https://hmcdrscan.site"
+   "id": "kei.fr.mangascantrad",
+   "to": "https://manga-scantrad.com"
+  },
+  {
+   "id": "kei.ru.readmanga",
+   "to": "https://a.zazaza.me"
   }
  ],
  "removed": [],
@@ -22,6 +26,10 @@
   },
   {
    "id": "kei.en.gingertoon",
+   "reason": "removed upstream"
+  },
+  {
+   "id": "kei.en.jinmangas",
    "reason": "removed upstream"
   },
   {
@@ -45,7 +53,15 @@
    "reason": "removed upstream"
   },
   {
+   "id": "kei.en.wuxiaworld",
+   "reason": "removed upstream"
+  },
+  {
    "id": "kei.en.zinmanga",
+   "reason": "removed upstream"
+  },
+  {
+   "id": "kei.es.infrafandub",
    "reason": "removed upstream"
   },
   {
@@ -63,13 +79,6 @@
  ],
  "deferred": [],
  "kept": [],
- "added": [
-  {
-   "id": "kei.en.genztoons",
-   "name": "Genz Toons",
-   "lang": "en",
-   "baseUrl": "https://genztoons.net"
-  }
- ],
+ "added": [],
  "updated": []
 }

@@ -1801,8 +1801,7 @@
 "kei.en.yaoihub": {
 "chapters": 0,
 "checked": "2026-12-14",
-"deadSince": "2026-12-03",
-"lastOk": "2026-12-01",
+"deadSince": "2026-12-14",
 "pages": 0,
 "popular": 0,
 "site": "up",
@@ -2429,14 +2428,14 @@
 "unverified": "2026-12-14"
 },
 "kei.fr.mangascantrad": {
-"chapters": 0,
+"chapters": 1003,
 "checked": "2026-12-14",
-"cloudflare": true,
-"deadSince": "2026-11-02",
-"pages": 0,
-"popular": 0,
-"site": "cloudflare",
-"status": "dead"
+"image": "ok",
+"lastOk": "2026-12-14",
+"pages": 2,
+"popular": 20,
+"sample": "Tales of Demons and Gods",
+"status": "ok"
 },
 "kei.fr.pantheonscan": {
 "chapters": 0,

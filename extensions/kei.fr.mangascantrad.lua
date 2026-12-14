@@ -2,9 +2,9 @@
 Engines.Madara {
 	id = "KEI_FRMANGASCANTRAD",
 	name = "Manga-Scantrad",
-	baseUrl = "https://manga-scantrad.io",
+	baseUrl = "https://manga-scantrad.com",
 	lang = "fr",
-	version = 5,
+	version = 6,
 	nsfw = false,
 	extension = "kei.fr.mangascantrad",
 	chapterMode = "MangaAjax",

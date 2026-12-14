@@ -2,9 +2,9 @@
 Engines.Grouple {
 	id = "KEI_RUREADMANGA",
 	name = "ReadManga",
-	baseUrl = "https://b.zazaza.me",
+	baseUrl = "https://a.zazaza.me",
 	lang = "ru",
-	version = 50,
+	version = 51,
 	nsfw = false,
 	extension = "kei.ru.readmanga",
 }

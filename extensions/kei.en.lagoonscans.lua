@@ -2,9 +2,9 @@
 Engines.MangaThemesia {
 	id = "KEI_ENLAGOONSCANS",
 	name = "Lagoon Scans",
-	baseUrl = "https://lagoonscans.com",
+	baseUrl = "https://lagoonscans.net",
 	lang = "en",
-	version = 1,
+	version = 2,
 	nsfw = false,
 	extension = "kei.en.lagoonscans",
 }
