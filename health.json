@@ -10,18 +10,14 @@
 "status": "ok"
 },
 "kei.all.allporncomicsco": {
-"chapters": 160,
-"checked": "2026-12-14",
-"image": "ok",
+"chapters": 0,
+"checked": "2026-12-16",
+"deadSince": "2026-12-16",
 "lastOk": "2026-12-14",
-"pages": 4,
-"pending": {
-"since": "2026-12-16",
+"pages": 0,
+"popular": 0,
+"site": "up",
 "status": "dead"
-},
-"popular": 24,
-"sample": "The Hole is Open [Kimtuk]",
-"status": "ok"
 },
 "kei.all.comicsvalley": {
 "chapters": 0,
@@ -105,28 +101,20 @@
 },
 "kei.en.allporncomicio": {
 "chapters": 25,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 103,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Sinful Lust All Latest chapters",
 "status": "ok"
 },
 "kei.en.apcomics": {
 "chapters": 14,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 175,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Sinful Lust",
 "status": "ok"
@@ -271,6 +259,10 @@
 "image": "ok",
 "lastOk": "2026-12-16",
 "pages": 3,
+"pending": {
+"since": "2026-12-16",
+"status": "partial"
+},
 "popular": 24,
 "sample": "The Melting Season",
 "status": "ok"
@@ -280,7 +272,7 @@
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 1,
+"pages": 6,
 "popular": 10,
 "sample": "Jinx [Octopusmanga]",
 "status": "ok"
@@ -307,24 +299,20 @@
 },
 "kei.en.decadencescans": {
 "chapters": 64,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 50,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Koi to Yobu ni wa Kimochi Warui",
 "status": "ok"
 },
 "kei.en.divascans": {
-"chapters": 50,
+"chapters": 51,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 12,
+"pages": 9,
 "popular": 24,
 "sample": "Obedient Pregnancy",
 "status": "ok"
@@ -426,34 +414,26 @@
 },
 "kei.en.gakamangas": {
 "chapters": 7,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 18,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 10,
 "sample": "Battle of anime’s strongest",
 "status": "ok"
 },
 "kei.en.galaxydegenscans": {
 "chapters": 44,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 34,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Reincarnated • The Hero Marries the Sage",
 "status": "ok"
 },
 "kei.en.gedecomix": {
-"chapters": 12,
+"chapters": 119,
 "checked": "2026-12-16",
 "lastOk": "2026-12-16",
 "pages": 0,
@@ -520,7 +500,7 @@
 "status": "ok"
 },
 "kei.en.hentai1io": {
-"chapters": 124,
+"chapters": 125,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
@@ -530,7 +510,7 @@
 "status": "ok"
 },
 "kei.en.hentai20lol": {
-"chapters": 124,
+"chapters": 125,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
@@ -545,8 +525,8 @@
 "image": "ok",
 "lastOk": "2026-12-16",
 "pages": 1,
-"popular": 15,
-"sample": "Yarimoku Matching 3: Repeated Live Insemination & Impregnation Play With the Masochistic Onaho",
+"popular": 14,
+"sample": "Exorcist no Haiboku Soushuuhen",
 "status": "ok"
 },
 "kei.en.hentaideck": {
@@ -645,7 +625,7 @@
 "lastOk": "2026-12-13",
 "pages": 0,
 "popular": 0,
-"site": "up",
+"site": "blocked",
 "status": "dead"
 },
 "kei.en.kaynscans": {
@@ -719,11 +699,11 @@
 "status": "ok"
 },
 "kei.en.lagoonscans": {
-"chapters": 54,
+"chapters": 55,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 14,
+"pages": 16,
 "popular": 20,
 "sample": "Star-Embracing Swordmaster",
 "status": "ok"
@@ -903,12 +883,16 @@
 "image": "ok",
 "lastOk": "2026-12-16",
 "pages": 8,
+"pending": {
+"since": "2026-12-16",
+"status": "dead"
+},
 "popular": 20,
 "sample": "Absolute Threshold",
 "status": "ok"
 },
 "kei.en.mangaowlio": {
-"chapters": 253,
+"chapters": 255,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
@@ -949,14 +933,10 @@
 },
 "kei.en.mangatellers": {
 "chapters": 1,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 14,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 6,
 "sample": "Kingdoms of Dreams",
 "status": "ok"
@@ -1051,13 +1031,13 @@
 "status": "dead"
 },
 "kei.en.manhwa18tx": {
-"chapters": 114,
+"chapters": 10,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 41,
+"pages": 21,
 "popular": 24,
-"sample": "The Heavenly Demon Wants a Quiet Life",
+"sample": "Operation Seduction",
 "status": "ok"
 },
 "kei.en.manhwa68": {
@@ -1070,37 +1050,33 @@
 "status": "dead"
 },
 "kei.en.manhwabuddy": {
-"chapters": 212,
+"chapters": 22,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 35,
+"pages": 17,
 "popular": 24,
-"sample": "The Bully In-Charge",
+"sample": "Hooked On You",
 "status": "ok"
 },
 "kei.en.manhwacomics": {
 "chapters": 8,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "bad",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 24,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "The BJ Manager Who Boosts His Favorability",
 "status": "partial"
 },
 "kei.en.manhwaddict": {
-"chapters": 114,
+"chapters": 88,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 41,
+"pages": 16,
 "popular": 24,
-"sample": "The Heavenly Demon Wants a Quiet Life",
+"sample": "I’m the Only Man on the Military Base",
 "status": "ok"
 },
 "kei.en.manhwaden": {
@@ -1114,13 +1090,13 @@
 "status": "ok"
 },
 "kei.en.manhwagalaxy": {
-"chapters": 114,
+"chapters": 9,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 41,
+"pages": 26,
 "popular": 24,
-"sample": "The Heavenly Demon Wants a Quiet Life",
+"sample": "Pure x Girl",
 "status": "ok"
 },
 "kei.en.manhwahubto": {
@@ -1143,18 +1119,13 @@
 "status": "dead"
 },
 "kei.en.manhwanex": {
-"chapters": 19,
-"checked": "2026-12-14",
-"image": "ok",
-"lastOk": "2026-12-14",
-"pages": 9,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
-"popular": 20,
+"chapters": 0,
+"checked": "2026-12-16",
+"lastOk": "2026-12-16",
+"pages": 0,
+"popular": 16,
 "sample": "A Glimpse of the Jianghu",
-"status": "ok"
+"status": "partial"
 },
 "kei.en.manhwaonline": {
 "chapters": 45,
@@ -1183,6 +1154,10 @@
 "lastOk": "2026-12-16",
 "movedTo": "https://www.manhwatoon.com",
 "pages": 19,
+"pending": {
+"since": "2026-12-16",
+"status": "dead"
+},
 "popular": 20,
 "sample": "One Piece",
 "status": "ok"
@@ -1232,7 +1207,7 @@
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 11,
+"pages": 1,
 "popular": 5,
 "sample": "The Lone Necromancer",
 "status": "ok"
@@ -1282,7 +1257,7 @@
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 1,
+"pages": 6,
 "popular": 10,
 "sample": "Jinx [Octopusmanga]",
 "status": "ok"
@@ -1339,14 +1314,10 @@
 },
 "kei.en.rackus": {
 "chapters": 92,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 16,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 29,
 "sample": "Winning Shot!",
 "status": "ok"
@@ -1529,16 +1500,12 @@
 "status": "ok"
 },
 "kei.en.rosesquadscans": {
-"chapters": 4,
-"checked": "2026-12-14",
-"lastOk": "2026-12-14",
+"chapters": 1,
+"checked": "2026-12-16",
+"lastOk": "2026-12-16",
 "pages": 0,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
-"sample": "Omune-chan no Sainan",
+"sample": "Winter That Year",
 "status": "partial"
 },
 "kei.en.rubycomics": {
@@ -1573,14 +1540,10 @@
 },
 "kei.en.seraphicdeviltry": {
 "chapters": 6,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 38,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Heartless",
 "status": "ok"
@@ -1616,12 +1579,12 @@
 "status": "ok"
 },
 "kei.en.suryascans": {
-"chapters": 6,
+"chapters": 46,
 "checked": "2026-12-16",
 "lastOk": "2026-12-16",
 "pages": 0,
 "popular": 240,
-"sample": "The Tale of the Skeleton Messenger",
+"sample": "The Black-Haired Grand Marshal of the U.S. Army",
 "status": "partial"
 },
 "kei.en.thunderscans": {
@@ -1675,18 +1638,13 @@
 "status": "ok"
 },
 "kei.en.toonilyme": {
-"chapters": 159,
-"checked": "2026-12-14",
-"image": "ok",
-"lastOk": "2026-12-14",
-"pages": 40,
-"pending": {
-"since": "2026-12-16",
-"status": "partial"
-},
+"chapters": 113,
+"checked": "2026-12-16",
+"lastOk": "2026-12-16",
+"pages": 0,
 "popular": 24,
 "sample": "MILF Hunting In Another World",
-"status": "ok"
+"status": "partial"
 },
 "kei.en.toonizy": {
 "chapters": 52,
@@ -1799,13 +1757,13 @@
 "status": "dead"
 },
 "kei.en.writerscans": {
-"chapters": 10,
+"chapters": 7,
 "checked": "2026-12-16",
 "image": "avif",
 "lastOk": "2026-12-16",
-"pages": 16,
+"pages": 11,
 "popular": 27,
-"sample": "Don't Confess to That Boy",
+"sample": "Simply Immature",
 "status": "ok"
 },
 "kei.en.wuxiaworld": {
@@ -1819,11 +1777,11 @@
 "status": "dead"
 },
 "kei.en.yakshacomics": {
-"chapters": 151,
+"chapters": 152,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 7,
+"pages": 6,
 "popular": 20,
 "sample": "Infinite Evolution Starting From Zero",
 "status": "ok"
@@ -1848,13 +1806,13 @@
 "status": "dead"
 },
 "kei.en.yaoiscanme": {
-"chapters": 26,
+"chapters": 67,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 84,
+"pages": 27,
 "popular": 24,
-"sample": "New World Order",
+"sample": "Origin Of Rite",
 "status": "ok"
 },
 "kei.en.zazamanga": {
@@ -1899,14 +1857,10 @@
 },
 "kei.es.asialotus": {
 "chapters": 127,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "bad",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 20,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Lluvia de Verano",
 "status": "partial"
@@ -1939,7 +1893,7 @@
 "lastOk": "2026-11-25",
 "pages": 0,
 "popular": 0,
-"site": "gone",
+"site": "blocked",
 "status": "dead"
 },
 "kei.es.bokugentranslation": {
@@ -1954,14 +1908,10 @@
 },
 "kei.es.bymichiscan": {
 "chapters": 9,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 66,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Hattori-sensei no quiere tener novia",
 "status": "ok"
@@ -1997,18 +1947,14 @@
 "status": "ok"
 },
 "kei.es.doujinshell": {
-"chapters": 1,
-"checked": "2026-12-14",
-"image": "ok",
-"lastOk": "2026-12-14",
-"pages": 12,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
+"blocked": true,
+"chapters": 0,
+"checked": "2026-12-16",
+"lastOk": "2026-12-16",
+"pages": 0,
 "popular": 12,
 "sample": "ESCUELA EN CASA 1",
-"status": "ok"
+"status": "partial"
 },
 "kei.es.hadesnofansub": {
 "chapters": 540,
@@ -2031,14 +1977,10 @@
 },
 "kei.es.houseofotakus": {
 "chapters": 165,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 20,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Soy el único con una desafortunada habilidad en otro mundo que Invoca a la Rebelión ~ Hasta que la habilidad más débil [Absorción] se lo trague todo ~",
 "status": "ok"
@@ -2054,13 +1996,13 @@
 "status": "dead"
 },
 "kei.es.inmortalscan": {
-"chapters": 57,
+"chapters": 1,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 10,
-"popular": 20,
-"sample": "La admisión es una pérdida de tiempo",
+"pages": 44,
+"popular": 16,
+"sample": "Lookism: El Gran Trato",
 "status": "ok"
 },
 "kei.es.inventariooculto": {
@@ -2084,15 +2026,11 @@
 "status": "ok"
 },
 "kei.es.kazokuden": {
-"chapters": 84,
-"checked": "2026-12-14",
+"chapters": 85,
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 19,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 15,
 "sample": "Un harem en un apocalipsis zombie",
 "status": "ok"
@@ -2108,13 +2046,13 @@
 "status": "ok"
 },
 "kei.es.leermanhwas": {
-"chapters": 181,
+"chapters": 50,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 33,
+"pages": 4,
 "popular": 24,
-"sample": "Jugador de nivel máximo",
+"sample": "Acuerdo antes de dormir",
 "status": "ok"
 },
 "kei.es.lolivault": {
@@ -2173,14 +2111,10 @@
 },
 "kei.es.marmota": {
 "chapters": 27,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 32,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Absolute Batman (2024)",
 "status": "ok"
@@ -2217,14 +2151,10 @@
 },
 "kei.es.nekoscans": {
 "chapters": 75,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 20,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 10,
 "sample": "Cruzando los muros del amor contigo",
 "status": "ok"
@@ -2261,28 +2191,20 @@
 },
 "kei.es.rakuentranslations": {
 "chapters": 69,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 17,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Class no Daikirai na Joshi to Kekkon Suru Koto ni Natta",
 "status": "ok"
 },
 "kei.es.richtoscan": {
 "chapters": 105,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 17,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "EL SUEÑO DE WOO HOO-YOUNG ROBANDO TALENTOS",
 "status": "ok"
@@ -2299,14 +2221,10 @@
 },
 "kei.es.seraphicdeviltry": {
 "chapters": 11,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 37,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "In These Words",
 "status": "ok"
@@ -2322,13 +2240,13 @@
 "status": "ok"
 },
 "kei.es.tmomanhwa": {
-"chapters": 181,
+"chapters": 50,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 33,
+"pages": 4,
 "popular": 24,
-"sample": "Jugador de nivel máximo",
+"sample": "Acuerdo antes de dormir",
 "status": "ok"
 },
 "kei.es.toones": {
@@ -2373,14 +2291,10 @@
 },
 "kei.es.undertranslations": {
 "chapters": 14,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 19,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "El Duque Villano Condenado por su Hija, la ‘Dama de Hielo’",
 "status": "ok"
@@ -2620,14 +2534,10 @@
 },
 "kei.it.nifteam": {
 "chapters": 1,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 36,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 25,
 "sample": "#DRCL Midnight Children",
 "status": "ok"
@@ -2644,14 +2554,10 @@
 },
 "kei.it.shinobiscans": {
 "chapters": 78,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 14,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Overgeared",
 "status": "ok"
@@ -2706,13 +2612,13 @@
 "status": "ok"
 },
 "kei.ja.raw1001": {
-"chapters": 34,
+"chapters": 410,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 25,
+"pages": 29,
 "popular": 42,
-"sample": "実力主義に拾われた鑑定士～奴隷扱いだった母国を捨てて、敵国の英雄はじめました～",
+"sample": "アオアシ",
 "status": "ok"
 },
 "kei.ja.rawinu": {
@@ -2726,13 +2632,13 @@
 "status": "ok"
 },
 "kei.ja.rawkuma": {
-"chapters": 2,
+"chapters": 1,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 34,
+"pages": 52,
 "popular": 20,
-"sample": "THE A-MEN",
+"sample": "Naraku-chan wa Komyukyou desu.: Chounan-do Dungeon Naraku to Shirazu Tokkun Shita Kekka, Monster yori Ningen ga Kowai Saikyou Tansakusha ni Narimashita",
 "status": "ok"
 },
 "kei.ja.rawlh": {
@@ -2800,7 +2706,7 @@
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 12,
+"pages": 10,
 "popular": 11,
 "sample": "Nós, Introvertidos",
 "status": "ok"
@@ -2817,28 +2723,20 @@
 },
 "kei.pt.borutoexplorer": {
 "chapters": 80,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 42,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 12,
 "sample": "Boruto: Naruto Next Generations",
 "status": "ok"
 },
 "kei.pt.cafecomyaoi": {
 "chapters": 80,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 49,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Colheita do Amor",
 "status": "ok"
@@ -2865,14 +2763,10 @@
 },
 "kei.pt.euphoriascan": {
 "chapters": 58,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 6,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "A Sedução da Serpente Sagrada",
 "status": "ok"
@@ -2899,11 +2793,11 @@
 "status": "partial"
 },
 "kei.pt.galaxscanlator": {
-"chapters": 35,
+"chapters": 63,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 20,
+"pages": 11,
 "popular": 14,
 "sample": "Savage Hero",
 "status": "ok"
@@ -2913,7 +2807,7 @@
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 7,
+"pages": 16,
 "popular": 10,
 "sample": "Cultivator From the Future",
 "status": "ok"
@@ -2945,14 +2839,10 @@
 },
 "kei.pt.hotcabaretscan": {
 "chapters": 36,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 40,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Just Give Me a Child",
 "status": "ok"
@@ -2983,14 +2873,10 @@
 },
 "kei.pt.kamisamaexplorer": {
 "chapters": 106,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 49,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Dragon Ball Super",
 "status": "ok"
@@ -3030,7 +2916,7 @@
 "image": "bad",
 "lastOk": "2026-12-16",
 "pages": 10,
-"popular": 20,
+"popular": 10,
 "sample": "The Greatest Estate Developer – O Melhor Engenheiro do Mundo",
 "status": "partial"
 },
@@ -3056,44 +2942,32 @@
 },
 "kei.pt.mrtenzus": {
 "chapters": 0,
-"checked": "2026-12-14",
-"lastOk": "2026-12-14",
+"checked": "2026-12-16",
+"lastOk": "2026-12-16",
 "pages": 0,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "Meu Namorado Perfeito",
 "status": "partial"
 },
 "kei.pt.nebulosascan": {
 "chapters": 72,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 9,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
 "sample": "A reencarnação da gansa dourada do alfa dominante",
 "status": "ok"
 },
 "kei.pt.ninjascan": {
-"chapters": 1305,
-"checked": "2026-12-14",
-"image": "ok",
+"chapters": 0,
+"checked": "2026-12-16",
+"deadSince": "2026-12-16",
 "lastOk": "2026-12-14",
-"pages": 14,
-"pending": {
-"since": "2026-12-16",
+"pages": 0,
+"popular": 0,
+"site": "blocked",
 "status": "dead"
-},
-"popular": 13,
-"sample": "Princípe Dragão Sagrado",
-"status": "ok"
 },
 "kei.pt.nocturnesummer": {
 "chapters": 51,
@@ -3116,7 +2990,7 @@
 "lastOk": "2026-11-24",
 "pages": 0,
 "popular": 0,
-"site": "gone",
+"site": "blocked",
 "status": "dead"
 },
 "kei.pt.pinkrosa": {
@@ -3189,14 +3063,10 @@
 },
 "kei.pt.tsundokutraducoes": {
 "chapters": 364,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "image": "ok",
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 28,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 50,
 "sample": "Mushoku Tensei: Reencarnação do Desempregado",
 "status": "ok"
@@ -3255,14 +3125,14 @@
 "status": "dead"
 },
 "kei.ru.mangachan": {
-"chapters": 0,
+"chapters": 262,
 "checked": "2026-12-16",
-"deadSince": "2026-12-14",
-"lastOk": "2026-12-13",
-"pages": 0,
-"popular": 0,
-"site": "up",
-"status": "dead"
+"image": "bad",
+"lastOk": "2026-12-16",
+"pages": 1,
+"popular": 20,
+"sample": "Girl the Wild's",
+"status": "partial"
 },
 "kei.ru.mangalib": {
 "chapters": 0,
@@ -3271,7 +3141,7 @@
 "lastOk": "2026-11-29",
 "pages": 0,
 "popular": 0,
-"site": "blocked",
+"site": "up",
 "status": "dead"
 },
 "kei.ru.mintmanga": {
@@ -3406,19 +3276,19 @@
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 21,
+"pages": 22,
 "popular": 20,
 "sample": "Sunny with a Chance of Heat",
 "status": "ok"
 },
 "otakio.desu": {
-"chapters": 254,
+"chapters": 72,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 18,
+"pages": 6,
 "popular": 20,
-"sample": "Логин Мурим",
+"sample": "Малышка-фея — злодейка",
 "status": "ok"
 },
 "otakio.dongmanmanhua": {
@@ -3427,7 +3297,7 @@
 "image": "ok",
 "lastOk": "2026-12-16",
 "pages": 55,
-"popular": 1331,
+"popular": 1332,
 "sample": "我们公会的爱豆",
 "status": "ok"
 },
@@ -3511,11 +3381,11 @@
 "status": "ok"
 },
 "otakio.inmanga": {
-"chapters": 1202,
+"chapters": 1203,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 34,
+"pages": 36,
 "popular": 10,
 "sample": "One Piece",
 "status": "ok"
@@ -3531,13 +3401,13 @@
 "status": "ok"
 },
 "otakio.leercapitulo": {
-"chapters": 274,
+"chapters": 165,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 22,
+"pages": 7,
 "popular": 24,
-"sample": "El Retorno Del Ranker",
+"sample": "God-level Assassin, I’m the Shadow (manhua)",
 "status": "ok"
 },
 "otakio.mangadex": {
@@ -3721,13 +3591,13 @@
 "status": "partial"
 },
 "otakio.webtoons": {
-"chapters": 137,
+"chapters": 310,
 "checked": "2026-12-16",
 "image": "ok",
 "lastOk": "2026-12-16",
-"pages": 134,
+"pages": 130,
 "popular": 10,
-"sample": "Operation: True Love",
+"sample": "Der allwissende Leser",
 "status": "ok"
 },
 "otakio.weebcentral": {
@@ -3773,16 +3643,12 @@
 "yzn.en.linkmanga": {
 "blocked": true,
 "chapters": 0,
-"checked": "2026-12-14",
+"checked": "2026-12-16",
 "cloudflare": true,
-"lastOk": "2026-12-14",
+"lastOk": "2026-12-16",
 "pages": 0,
-"pending": {
-"since": "2026-12-16",
-"status": "dead"
-},
 "popular": 20,
-"sample": "The Lazy Prince Becomes a Genius",
+"sample": "Magic Emperor",
 "status": "partial"
 },
 "yzn.en.mangamaniacs": {
