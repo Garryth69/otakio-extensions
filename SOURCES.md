@@ -1,7 +1,7 @@
 # Sources
 
 Every source in the [Otakio extension repository](README.md), by language. Working sources come first.
-Last automated check: 2026-12-16.
+Last automated check: 2026-12-17.
 
 Status:
 - **🟢 works:** listing, chapters and pages tested;
@@ -35,7 +35,7 @@ Status:
 ## English
 
 <details>
-<summary>196 sources, 141 working</summary>
+<summary>196 sources, 139 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -56,7 +56,6 @@ Status:
 | Bun Manga | bunmanga.com | 🟢 works | keiyoushi theme |  |
 | CartoonPorn | cartoonporn.to | 🟢 works | keiyoushi theme | yes |
 | Cocomic | cocomic.co | 🟢 works | keiyoushi theme |  |
-| Comizy | comizy.io | 🟢 works | keiyoushi theme |  |
 | Cucumber Manga | cucumbermanga.com | 🟢 works | keiyoushi theme | yes |
 | Danke fürs Lesen | danke.moe | 🟢 works | keiyoushi theme |  |
 | Death Toll Scans | reader.deathtollscans.net | 🟢 works | keiyoushi theme |  |
@@ -110,7 +109,6 @@ Status:
 | Manga Eclipse | mangaeclipse.com | 🟢 works | keiyoushi theme |  |
 | Mangaforfree.com | mangaforfree.com | 🟢 works | keiyoushi theme | yes |
 | MangaGG | mangagg.com | 🟢 works | keiyoushi theme |  |
-| MangaHot | mangahot.org | 🟢 works | keiyoushi theme | yes |
 | MangaK | mangak.io | 🟢 works | keiyoushi theme |  |
 | Mangakakalot | www.mangakakalove.com | 🟢 works | native (Otakio) |  |
 | MangaKatana | mangakatana.com | 🟢 works | native (Otakio) |  |
@@ -181,6 +179,7 @@ Status:
 | Zazamanga | www.zazamanga.com | 🟢 works | keiyoushi theme |  |
 | Zinmanga.net | www.zinmanga.net | 🟢 works | keiyoushi theme |  |
 | 9Hentai | 9hentai.so | 🟡 partial | native (Otakio) | yes |
+| Comizy | comizy.io | 🟡 partial | keiyoushi theme |  |
 | GEDE Comix | gedecomix.com | 🟡 partial | keiyoushi theme | yes |
 | Genz Toons | genztoons.org | 🟡 partial | keiyoushi theme |  |
 | Gourmet Scans | gourmetsupremacy.com | 🟡 partial | keiyoushi theme |  |
@@ -216,6 +215,7 @@ Status:
 | Lgbtics | lgbtics.com | 🔴 down | keiyoushi theme | yes |
 | Manga Trend | mangatrend.org | 🔴 down | keiyoushi theme |  |
 | Manga18Free | manga18free.com | 🔴 down | keiyoushi theme | yes |
+| MangaHot | mangahot.org | 🔴 down | keiyoushi theme | yes |
 | Manhua Zonghe | www.manhuazonghe.com | 🔴 down | keiyoushi theme | yes |
 | ManhuaUS | manhuaus.com | 🔴 down | keiyoushi theme |  |
 | Manhwa18.today | www.manhwa18.today | 🔴 down | keiyoushi theme | yes |
@@ -361,7 +361,7 @@ Status:
 ## French
 
 <details>
-<summary>17 sources, 9 working</summary>
+<summary>17 sources, 8 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -371,10 +371,10 @@ Status:
 | Lelmanga | www.lelmanga.com | 🟢 works | keiyoushi theme |  |
 | Manga-Corporation | manga-corporation.com | 🟢 works | keiyoushi theme |  |
 | Manga-Scantrad | manga-scantrad.com | 🟢 works | keiyoushi theme |  |
-| MangaHub.fr | mangahub.fr | 🟢 works | keiyoushi theme |  |
 | Scantrad Union | scantrad-union.com | 🟢 works | native (Otakio) |  |
 | Sushi-Scan | sushiscan.net | 🟢 works | keiyoushi theme |  |
 | HentaiZone | hentaizone.xyz | 🟡 partial | keiyoushi theme | yes |
+| MangaHub.fr | mangahub.fr | 🟡 partial | keiyoushi theme |  |
 | Pantheon Scan | pantheon-scan.com | 🟡 partial | keiyoushi theme |  |
 | Blue Solo | bluesolo.org | 🔴 down | keiyoushi theme |  |
 | HistoireDHentai | hhentai.fr | 🔴 down | keiyoushi theme | yes |
