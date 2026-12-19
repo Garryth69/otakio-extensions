@@ -1,7 +1,7 @@
 # Sources
 
 Every source in the [Otakio extension repository](README.md), by language. Working sources come first.
-Last automated check: 2026-12-18.
+Last automated check: 2026-12-19.
 
 Status:
 - **🟢 works:** listing, chapters and pages tested;
@@ -59,6 +59,7 @@ Status:
 | Cucumber Manga | cucumbermanga.com | 🟢 works | keiyoushi theme | yes |
 | Danke fürs Lesen | danke.moe | 🟢 works | keiyoushi theme |  |
 | Death Toll Scans | reader.deathtollscans.net | 🟢 works | keiyoushi theme |  |
+| Decadence Scans | reader.decadencescans.com | 🟢 works | keiyoushi theme |  |
 | Diva Scans | divascans.org | 🟢 works | keiyoushi theme |  |
 | Drake Scans | drakecomic.net | 🟢 works | keiyoushi theme |  |
 | Elf Toon | elftoon.net | 🟢 works | keiyoushi theme |  |
@@ -123,7 +124,6 @@ Status:
 | Manhuanext | manhuanext.com | 🟢 works | keiyoushi theme |  |
 | ManhuaPlus (Unoriginal) | manhuaplus.org | 🟢 works | keiyoushi theme |  |
 | Manhwa Reads | manhwareads.com | 🟢 works | keiyoushi theme |  |
-| Manhwa Toon | www.manhwatoon.me | 🟢 works | keiyoushi theme |  |
 | Manhwa18.cc | manhwa18.cc | 🟢 works | keiyoushi theme | yes |
 | Manhwa18TX | manhwa18tx.com | 🟢 works | keiyoushi theme |  |
 | ManhwaBuddy | manhwabuddy.com | 🟢 works | keiyoushi theme |  |
@@ -204,7 +204,6 @@ Status:
 | Borat Scans | boratscans.com | 🔴 down | keiyoushi theme |  |
 | BrainRotComics | brainrotcomics.com | 🔴 down | keiyoushi theme |  |
 | Comic Asura | comicasura.net | 🔴 down | keiyoushi theme |  |
-| Decadence Scans | reader.decadencescans.com | 🔴 down | keiyoushi theme |  |
 | DragonTea | dragontea.ink | 🔴 down | keiyoushi theme |  |
 | Ero18x | ero18x.com | 🔴 down | keiyoushi theme | yes |
 | GingeRTooN | gingertoon.com | 🔴 down | keiyoushi theme | yes |
@@ -217,6 +216,7 @@ Status:
 | MangaHot | mangahot.org | 🔴 down | keiyoushi theme | yes |
 | Manhua Zonghe | www.manhuazonghe.com | 🔴 down | keiyoushi theme | yes |
 | ManhuaUS | manhuaus.com | 🔴 down | keiyoushi theme |  |
+| Manhwa Toon | www.manhwatoon.me | 🔴 down | keiyoushi theme |  |
 | Manhwa18.today | www.manhwa18.today | 🔴 down | keiyoushi theme | yes |
 | Manhwa68 | manhwa68.com | 🔴 down | keiyoushi theme | yes |
 | ManhwaManhua | manhwamanhua.com | 🔴 down | keiyoushi theme | yes |
@@ -296,7 +296,7 @@ Status:
 ## Spanish
 
 <details>
-<summary>55 sources, 38 working</summary>
+<summary>55 sources, 39 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -304,6 +304,7 @@ Status:
 | Cerberus Series | legionscans.com/wp | 🟢 works | keiyoushi theme |  |
 | Dark Room Fansub | lector-darkroomfansub.blogspot.com | 🟢 works | keiyoushi theme | yes |
 | Dat-Gar Scan | datgarscanlation.blogspot.com | 🟢 works | keiyoushi theme |  |
+| DoujinsHell | doujinshell.net | 🟢 works | keiyoushi theme | yes |
 | DragonTranslation.org | dragontranslation.org | 🟢 works | yuzono theme |  |
 | Hades no Fansub | lectorhades.latamtoon.com | 🟢 works | keiyoushi theme |  |
 | HeavenManga | heavenmanga.com | 🟢 works | native (Otakio) |  |
@@ -348,7 +349,6 @@ Status:
 | Bega Translation | begatranslation.com | 🔴 down | keiyoushi theme |  |
 | Bloom Scans | bloomscans.com | 🔴 down | keiyoushi theme |  |
 | BokugenTranslation | bokugents.com | 🔴 down | keiyoushi theme |  |
-| DoujinsHell | doujinshell.net | 🔴 down | keiyoushi theme | yes |
 | HOMOcdrs | hmcdrscan.site | 🔴 down | keiyoushi theme |  |
 | InfraFandub | infrafandub.com | 🔴 down | keiyoushi theme |  |
 | Mangas No Sekai | mangasnosekai.com | 🔴 down | keiyoushi theme |  |
@@ -435,19 +435,19 @@ Status:
 ## Japanese
 
 <details>
-<summary>9 sources, 8 working</summary>
+<summary>9 sources, 7 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
 | Jmanga | jmanga.cloud | 🟢 works | keiyoushi theme |  |
 | Love4u | love4u.net | 🟢 works | keiyoushi theme |  |
 | NihonKuni | nihonkuni.com | 🟢 works | keiyoushi theme |  |
-| Raw Otaku | rawotaku.com | 🟢 works | keiyoushi theme |  |
 | Raw1001 | raw1001.net | 🟢 works | keiyoushi theme |  |
 | RawINU | rawinu.com | 🟢 works | keiyoushi theme |  |
 | Rawkuma | rawkuma.net | 🟢 works | keiyoushi theme |  |
 | WeLoveManga | weloma.net | 🟢 works | keiyoushi theme |  |
 | Kmansin09 | kmansin09.top | 🟡 partial | keiyoushi theme |  |
+| Raw Otaku | rawotaku.com | 🔴 down | keiyoushi theme |  |
 
 </details>
 

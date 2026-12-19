@@ -33,11 +33,11 @@ tab offers it with one click.
 | [Multi-language](SOURCES.md#multi-language) | 10 | 7 |
 | [English](SOURCES.md#english) | 196 | 137 |
 | [Portuguese (Brazil)](SOURCES.md#portuguese-brazil) | 45 | 31 |
-| [Spanish](SOURCES.md#spanish) | 55 | 38 |
+| [Spanish](SOURCES.md#spanish) | 55 | 39 |
 | [French](SOURCES.md#french) | 17 | 8 |
 | [Italian](SOURCES.md#italian) | 13 | 10 |
 | [Russian](SOURCES.md#russian) | 14 | 6 |
-| [Japanese](SOURCES.md#japanese) | 9 | 8 |
+| [Japanese](SOURCES.md#japanese) | 9 | 7 |
 | [Chinese](SOURCES.md#chinese) | 5 | 3 |
 | **Total** | **364** | **248** |
 
