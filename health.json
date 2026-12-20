@@ -2091,15 +2091,6 @@
 "site": "cloudflare",
 "status": "dead"
 },
-"kei.es.mangatv": {
-"chapters": 1,
-"checked": "2026-12-19",
-"lastOk": "2026-12-19",
-"pages": 0,
-"popular": 25,
-"sample": "Mairimashita Senpai",
-"status": "partial"
-},
 "kei.es.manhwalatino": {
 "chapters": 0,
 "checked": "2026-12-19",
@@ -3315,6 +3306,42 @@
 "sample": "逃离长空篇",
 "status": "ok"
 },
+"otakio.blitztoons": {
+"chapters": 255,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 39,
+"popular": 24,
+"status": "ok"
+},
+"otakio.cgbum": {
+"chapters": 22,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 10,
+"popular": 30,
+"status": "ok"
+},
+"otakio.characterdesignreferences": {
+"chapters": 1,
+"checked": "2026-12-17",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 379,
+"popular": 30,
+"status": "ok"
+},
+"otakio.chikari": {
+"chapters": 651,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 24,
+"popular": 36,
+"status": "ok"
+},
 "otakio.comicskingdom": {
 "chapters": 1,
 "checked": "2026-12-19",
@@ -3353,6 +3380,16 @@
 "pages": 14,
 "popular": 155,
 "sample": "Omniscient Reader's Viewpoint",
+"status": "ok"
+},
+"otakio.globalcomix": {
+"chapters": 9,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-13",
+"pages": 24,
+"popular": 24,
+"sample": "HAPPY the Series",
 "status": "ok"
 },
 "otakio.guazimanhua": {
@@ -3424,6 +3461,24 @@
 "sample": "Invencível (2003)",
 "status": "ok"
 },
+"otakio.ichijou": {
+"chapters": 51,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 9,
+"popular": 30,
+"status": "ok"
+},
+"otakio.imperiodabritannia": {
+"chapters": 103,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 16,
+"popular": 24,
+"status": "ok"
+},
 "otakio.inmanga": {
 "chapters": 1204,
 "checked": "2026-12-19",
@@ -3444,6 +3499,25 @@
 "sample": "Romeria Senki ~Maou wo Taoshita Ato mo Jinrui Yabasou Dakara Guntai Soshiki Shita~",
 "status": "ok"
 },
+"otakio.leagueoflegends": {
+"chapters": 5,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-13",
+"pages": 15,
+"popular": 13,
+"sample": "엇갈린 별",
+"status": "ok"
+},
+"otakio.lectorhentai": {
+"chapters": 1,
+"checked": "2026-12-17",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 23,
+"popular": 25,
+"status": "ok"
+},
 "otakio.leercapitulo": {
 "chapters": 967,
 "checked": "2026-12-19",
@@ -3452,6 +3526,16 @@
 "pages": 7,
 "popular": 24,
 "sample": "Emperador Mágico",
+"status": "ok"
+},
+"otakio.mangaclub": {
+"chapters": 72,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-13",
+"pages": 20,
+"popular": 20,
+"sample": "After breaking up with the school beauty, I became a martial arts master RU",
 "status": "ok"
 },
 "otakio.mangadex": {
@@ -3474,6 +3558,24 @@
 "sample": "Martial Peak",
 "status": "ok"
 },
+"otakio.mangahome": {
+"chapters": 217,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 13,
+"popular": 40,
+"status": "ok"
+},
+"otakio.mangahub": {
+"chapters": 336,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 39,
+"popular": 30,
+"status": "ok"
+},
 "otakio.mangakakalot": {
 "chapters": 3877,
 "checked": "2026-12-19",
@@ -3494,6 +3596,16 @@
 "sample": "Martial Peak",
 "status": "ok"
 },
+"otakio.mangamulti": {
+"chapters": 47,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-13",
+"pages": 11,
+"popular": 20,
+"sample": "Absolute Regression PT",
+"status": "ok"
+},
 "otakio.mangapill": {
 "chapters": 405,
 "checked": "2026-12-19",
@@ -3502,6 +3614,24 @@
 "pages": 24,
 "popular": 10,
 "sample": "Berserk",
+"status": "ok"
+},
+"otakio.mangataro": {
+"chapters": 1207,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 53,
+"popular": 24,
+"status": "ok"
+},
+"otakio.mangatoon": {
+"chapters": 25,
+"checked": "2026-12-17",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 48,
+"popular": 18,
 "status": "ok"
 },
 "otakio.mangatown": {
@@ -3514,6 +3644,26 @@
 "sample": "Tales of Demons and Gods",
 "status": "ok"
 },
+"otakio.mangatube": {
+"chapters": 5,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-13",
+"pages": 17,
+"popular": 10,
+"sample": "One Piece",
+"status": "ok"
+},
+"otakio.mangatv": {
+"chapters": 52,
+"checked": "2026-12-19",
+"image": "ok",
+"lastOk": "2026-12-19",
+"pages": 17,
+"popular": 25,
+"sample": "Mairimashita Senpai",
+"status": "ok"
+},
 "otakio.mangaworld": {
 "chapters": 1204,
 "checked": "2026-12-19",
@@ -3522,6 +3672,15 @@
 "pages": 17,
 "popular": 20,
 "sample": "One Piece",
+"status": "ok"
+},
+"otakio.mangeek": {
+"chapters": 198,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 120,
+"popular": 125,
 "status": "ok"
 },
 "otakio.mangotoons": {
@@ -3598,6 +3757,54 @@
 "sample": "La venganza del sabueso de sangre de hierro",
 "status": "ok"
 },
+"otakio.onepiecetube": {
+"chapters": 2,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-13",
+"pages": 45,
+"popular": 11,
+"sample": "One Piece Anime Comics",
+"status": "ok"
+},
+"otakio.onlythebesthentai": {
+"chapters": 1,
+"checked": "2026-12-17",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 36,
+"popular": 20,
+"status": "ok"
+},
+"otakio.peppercarrot": {
+"chapters": 5,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-13",
+"pages": 6,
+"popular": 1,
+"sample": "Pepper&Carrot",
+"status": "ok"
+},
+"otakio.risentoons": {
+"chapters": 227,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 30,
+"popular": 24,
+"status": "ok"
+},
+"otakio.sandraandwoo": {
+"chapters": 1369,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-13",
+"pages": 1,
+"popular": 1,
+"sample": "Sandra und Woo",
+"status": "ok"
+},
 "otakio.scantradunion": {
 "chapters": 98,
 "checked": "2026-12-19",
@@ -3606,6 +3813,15 @@
 "pages": 27,
 "popular": 210,
 "sample": "Aiki",
+"status": "ok"
+},
+"otakio.submanhwa": {
+"chapters": 104,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 5,
+"popular": 10,
 "status": "ok"
 },
 "otakio.terrahistoricus": {
@@ -3642,6 +3858,15 @@
 "sample": "Sexo con Demonios XXX",
 "status": "ok"
 },
+"otakio.vyvymanga": {
+"chapters": 111,
+"checked": "2026-12-13",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 20,
+"popular": 36,
+"status": "ok"
+},
 "otakio.webtoons": {
 "chapters": 138,
 "checked": "2026-12-19",
@@ -3660,6 +3885,15 @@
 "pages": 18,
 "popular": 32,
 "sample": "One Piece",
+"status": "ok"
+},
+"otakio.yaoimangaonline": {
+"chapters": 1,
+"checked": "2026-12-17",
+"image": "ok",
+"lastOk": "2026-12-17",
+"pages": 11,
+"popular": 24,
 "status": "ok"
 },
 "otakio.zeurelscan": {

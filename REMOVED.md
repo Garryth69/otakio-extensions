@@ -8,6 +8,7 @@ check for more than 90 days), **site closed**, **opt-out** (the site owner asked
 
 | Date | Extension | Site | Reason |
 |---|---|---|---|
+| 2026-12-19 | Manga  TV | mangatv.net | replaced by the native otakio.mangatv (the site now encrypts its page list) |
 | 2026-11-23 | Hades Scans | hadesscans.com | removed upstream |
 | 2026-11-23 | Manga Romance | mangaromance19.com | removed upstream |
 | 2026-11-23 | NihonKuni | nihonkuni.com | removed upstream |

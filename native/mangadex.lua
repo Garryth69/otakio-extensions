@@ -1,12 +1,12 @@
 -- @id otakio.mangadex
 -- @name MangaDex
 -- @lang all
--- @version 2
+-- @version 3
 -- @nsfw false
 -- @baseUrl https://mangadex.org
 -- Native Otakio extension using the official MangaDex JSON API.
 
-local MD = Parser:new("MangaDex", "https://mangadex.org", "DIF", "OTAKIO_MANGADEX", 1)
+local MD = Parser:new("MangaDex", "https://mangadex.org", "DIF", "OTAKIO_MANGADEX", 3)
 local api = "https://api.mangadex.org"
 local cdn = "https://uploads.mangadex.org"
 local limit = 24
@@ -24,8 +24,11 @@ local PREFERRED = {
 	Vietnamese = {"vi", "en"},
 	Romanian = {"ro", "en"},
 	Japanese = {"ja", "en"},
-	SimplifiedChinese = {"zh", "zh-hk", "en"},
-	TraditionalChinese = {"zh-hk", "zh", "en"}
+	ChineseSimplified = {"zh", "zh-hk", "en"},
+	ChineseTraditional = {"zh-hk", "zh", "en"},
+	Korean = {"ko", "en"},
+	Indonesian = {"id", "en"},
+	Thai = {"th", "en"}
 }
 
 local function languages()

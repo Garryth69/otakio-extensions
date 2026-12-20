@@ -1,7 +1,7 @@
 -- @id otakio.guazimanhua
 -- @name 瓜子漫画 (Guazi Manhua)
 -- @lang zh
--- @version 1
+-- @version 2
 -- @nsfw false
 -- @baseUrl https://www.guazimanhua.com
 -- Native Otakio extension: Guazi Manhua (Chinese manhua catalog, plain HTML).
@@ -10,7 +10,7 @@
 local U = Engines.util
 local BASE = "https://www.guazimanhua.com"
 
-local p = U.newParser({id = "OTAKIO_GUAZIMANHUA", name = "瓜子漫画 (Guazi Manhua)", baseUrl = BASE, lang = "zh", version = 1, engine = "native"}, {})
+local p = U.newParser({id = "OTAKIO_GUAZIMANHUA", name = "瓜子漫画 (Guazi Manhua)", baseUrl = BASE, lang = "zh", version = 2, engine = "native"}, {})
 
 local function H()
 	return {Referer = BASE .. "/"}
@@ -80,7 +80,7 @@ end
 function p:prepareChapter(chapter, dt)
 	local url = U.absolute(BASE, chapter.Link)
 	local doc = Http.getDocument(url, H())
-	for _, img in ipairs(doc:select("section.reader-images img")) do
+	for _, img in ipairs(doc:select("section.reader-images img, [data-reader-images] img.reading-image")) do
 		local src = img:attr("data-src") ~= "" and img:attr("abs:data-src") or img:attr("abs:src")
 		if src ~= "" then
 			dt[#dt + 1] = Http.image(src, url)

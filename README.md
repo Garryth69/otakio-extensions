@@ -21,8 +21,9 @@ tab offers it with one click.
   third-party website, the way a browser would.
 - This project has no affiliation with the listed websites, publishers or authors. Site names only identify where an
   extension reads from.
-- No extension works around anti-bot protection (Cloudflare and similar), paywalls or logins. Sites that require that
-  are marked as down.
+- Extensions only read the free content every visitor sees. Where a site's own check is passed by the browser on its
+  own (a proof of work), an extension passes it the same way keiyoushi's extensions do. No extension solves captchas
+  or Cloudflare challenges, logs in or unlocks paid content. Sites that require that are marked as down.
 - **Removal requests:** see [REMOVAL.md](REMOVAL.md). Removed sources are listed in [REMOVED.md](REMOVED.md).
 - Support the authors: buy official releases and use official services.
 
@@ -30,16 +31,17 @@ tab offers it with one click.
 
 | Language | Sources | 🟢 working |
 |---|---:|---:|
-| [Multi-language](SOURCES.md#multi-language) | 10 | 7 |
-| [English](SOURCES.md#english) | 196 | 137 |
-| [Portuguese (Brazil)](SOURCES.md#portuguese-brazil) | 45 | 31 |
-| [Spanish](SOURCES.md#spanish) | 55 | 39 |
+| [Multi-language](SOURCES.md#multi-language) | 19 | 16 |
+| [English](SOURCES.md#english) | 203 | 144 |
+| [Portuguese (Brazil)](SOURCES.md#portuguese-brazil) | 49 | 35 |
+| [Spanish](SOURCES.md#spanish) | 57 | 42 |
 | [French](SOURCES.md#french) | 17 | 8 |
+| [German](SOURCES.md#german) | 2 | 2 |
 | [Italian](SOURCES.md#italian) | 13 | 10 |
 | [Russian](SOURCES.md#russian) | 14 | 6 |
 | [Japanese](SOURCES.md#japanese) | 9 | 7 |
 | [Chinese](SOURCES.md#chinese) | 5 | 3 |
-| **Total** | **364** | **248** |
+| **Total** | **389** | **274** |
 
 **[Full list of sources, with site, status and type → SOURCES.md](SOURCES.md)**
 

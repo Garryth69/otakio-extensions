@@ -382,5 +382,13 @@
   "origin": "keiyoushi",
   "date": "2026-11-23",
   "reason": "removed upstream"
+ },
+ {
+  "id": "kei.es.mangatv",
+  "name": "Manga  TV",
+  "baseUrl": "https://mangatv.net",
+  "origin": "keiyoushi",
+  "date": "2026-12-19",
+  "reason": "replaced by the native otakio.mangatv (the site now encrypts its page list)"
  }
 ]
