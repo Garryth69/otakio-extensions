@@ -32,16 +32,16 @@ tab offers it with one click.
 | Language | Sources | 🟢 working |
 |---|---:|---:|
 | [Multi-language](SOURCES.md#multi-language) | 19 | 16 |
-| [English](SOURCES.md#english) | 203 | 144 |
-| [Portuguese (Brazil)](SOURCES.md#portuguese-brazil) | 49 | 35 |
-| [Spanish](SOURCES.md#spanish) | 57 | 42 |
-| [French](SOURCES.md#french) | 17 | 8 |
+| [English](SOURCES.md#english) | 203 | 152 |
+| [Portuguese (Brazil)](SOURCES.md#portuguese-brazil) | 49 | 34 |
+| [Spanish](SOURCES.md#spanish) | 57 | 40 |
+| [French](SOURCES.md#french) | 17 | 9 |
 | [German](SOURCES.md#german) | 2 | 2 |
 | [Italian](SOURCES.md#italian) | 13 | 10 |
 | [Russian](SOURCES.md#russian) | 14 | 6 |
 | [Japanese](SOURCES.md#japanese) | 9 | 7 |
-| [Chinese](SOURCES.md#chinese) | 5 | 3 |
-| **Total** | **389** | **274** |
+| [Chinese](SOURCES.md#chinese) | 5 | 4 |
+| **Total** | **389** | **281** |
 
 **[Full list of sources, with site, status and type → SOURCES.md](SOURCES.md)**
 
