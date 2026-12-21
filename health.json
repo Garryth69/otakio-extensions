@@ -10,14 +10,14 @@
 "status": "ok"
 },
 "kei.all.allporncomicsco": {
-"chapters": 0,
+"chapters": 160,
 "checked": "2026-12-21",
-"deadSince": "2026-12-16",
-"lastOk": "2026-12-14",
-"pages": 0,
-"popular": 0,
-"site": "up",
-"status": "dead"
+"image": "ok",
+"lastOk": "2026-12-21",
+"pages": 4,
+"popular": 24,
+"sample": "The Hole is Open [Kimtuk]",
+"status": "ok"
 },
 "kei.all.comicsvalley": {
 "chapters": 0,
@@ -429,13 +429,14 @@
 "status": "ok"
 },
 "kei.en.gedecomix": {
-"chapters": 10,
+"chapters": 5,
 "checked": "2026-12-21",
+"image": "ok",
 "lastOk": "2026-12-21",
-"pages": 0,
+"pages": 19,
 "popular": 20,
 "sample": "AI Collab [Redoxa]",
-"status": "partial"
+"status": "ok"
 },
 "kei.en.genztoons": {
 "chapters": 214,
@@ -1152,15 +1153,10 @@
 },
 "kei.en.manhwatoon": {
 "chapters": 1208,
-"checked": "2026-12-20",
+"checked": "2026-12-21",
 "image": "ok",
-"lastOk": "2026-12-20",
-"movedTo": "https://www.manhwatoon.com",
+"lastOk": "2026-12-21",
 "pages": 19,
-"pending": {
-"since": "2026-12-21",
-"status": "dead"
-},
 "popular": 20,
 "sample": "One Piece",
 "status": "ok"

@@ -4,9 +4,9 @@ Engines.Madara {
 	name = "AllPornComics.co",
 	baseUrl = "https://allporncomics.co",
 	lang = "all",
-	version = 2,
+	version = 3,
 	nsfw = true,
 	extension = "kei.all.allporncomicsco",
-	mangaSubString = "comic",
+	chapterMode = "MangaAjax",
 	archiveUrlSelector = "h3 > a:not([target=_self]):last-of-type",
 }

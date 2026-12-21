@@ -2,9 +2,9 @@
 Engines.Madara {
 	id = "KEI_ENMANHWATOON",
 	name = "Manhwa Toon",
-	baseUrl = "https://www.manhwatoon.me",
+	baseUrl = "https://www.manhwatoon.com",
 	lang = "en",
-	version = 2,
+	version = 3,
 	nsfw = false,
 	extension = "kei.en.manhwatoon",
 	chapterMode = "MangaAjax",

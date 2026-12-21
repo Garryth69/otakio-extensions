@@ -4,9 +4,10 @@ Engines.Madara {
 	name = "GEDE Comix",
 	baseUrl = "https://gedecomix.com",
 	lang = "en",
-	version = 1,
+	version = 2,
 	nsfw = true,
 	extension = "kei.en.gedecomix",
 	mangaSubString = "porncomic",
 	chapterMode = "MangaAjax",
+	pageListSelector = ".mc-rpage",
 }

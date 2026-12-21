@@ -1,21 +1,9 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-21",
  "moved": [
   {
-   "id": "kei.en.lagoonscans",
-   "to": "https://lagoonscans.net"
-  },
-  {
-   "id": "kei.en.yaoihub",
-   "to": "https://yaoihub.io"
-  },
-  {
-   "id": "kei.fr.mangascantrad",
-   "to": "https://manga-scantrad.com"
-  },
-  {
-   "id": "kei.ru.readmanga",
-   "to": "https://a.zazaza.me"
+   "id": "kei.en.manhwatoon",
+   "to": "https://www.manhwatoon.com"
   }
  ],
  "removed": [],
@@ -80,5 +68,18 @@
  "deferred": [],
  "kept": [],
  "added": [],
- "updated": []
+ "updated": [
+  {
+   "id": "kei.all.allporncomicsco",
+   "name": "AllPornComics.co",
+   "from": "dead",
+   "to": "ok"
+  },
+  {
+   "id": "kei.en.gedecomix",
+   "name": "GEDE Comix",
+   "from": "partial",
+   "to": "ok"
+  }
+ ]
 }

@@ -15,10 +15,11 @@ Status:
 ## Multi-language
 
 <details>
-<summary>19 sources, 15 working</summary>
+<summary>19 sources, 16 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
+| AllPornComics.co | allporncomics.co | 🟢 works | keiyoushi theme | yes |
 | Comics Kingdom | wp.comicskingdom.com | 🟢 works | native (Otakio) |  |
 | GlobalComix | globalcomix.com | 🟢 works | native (Otakio) | yes |
 | Grabber Zone | grabber.zone | 🟢 works | keiyoushi theme |  |
@@ -34,7 +35,6 @@ Status:
 | Sandra and Woo | www.sandraandwoo.com | 🟢 works | native (Otakio) |  |
 | Webtoons | www.webtoons.com | 🟢 works | native (Otakio) |  |
 | Yaoi Manga Online | yaoimangaonline.com | 🟢 works | native (Otakio) | yes |
-| AllPornComics.co | allporncomics.co | 🔴 down | keiyoushi theme | yes |
 | Comics Valley | comicsvalley.com | 🔴 down | keiyoushi theme | yes |
 | Manga Multi | www.mangamulti.com | 🔴 down | native (Otakio) |  |
 | Manhwa-raw | manhwa-raw.com | 🔴 down | keiyoushi theme | yes |
@@ -44,7 +44,7 @@ Status:
 ## English
 
 <details>
-<summary>203 sources, 152 working</summary>
+<summary>203 sources, 153 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -81,6 +81,7 @@ Status:
 | Frieren Online | www.frieren.online | 🟢 works | keiyoushi theme |  |
 | GakaMangas | gakamangas.com | 🟢 works | keiyoushi theme |  |
 | GalaxyDegenScans | gdscans.com | 🟢 works | keiyoushi theme |  |
+| GEDE Comix | gedecomix.com | 🟢 works | keiyoushi theme | yes |
 | Genz Toons | genztoons.org | 🟢 works | keiyoushi theme |  |
 | Genz Toons | genztoons.net | 🟢 works | keiyoushi theme |  |
 | Guya | guya.cubari.moe | 🟢 works | keiyoushi theme |  |
@@ -142,7 +143,7 @@ Status:
 | Manhuanext | manhuanext.com | 🟢 works | keiyoushi theme |  |
 | ManhuaPlus (Unoriginal) | manhuaplus.org | 🟢 works | keiyoushi theme |  |
 | Manhwa Reads | manhwareads.com | 🟢 works | keiyoushi theme |  |
-| Manhwa Toon | www.manhwatoon.me | 🟢 works | keiyoushi theme |  |
+| Manhwa Toon | www.manhwatoon.com | 🟢 works | keiyoushi theme |  |
 | Manhwa18.cc | manhwa18.cc | 🟢 works | keiyoushi theme | yes |
 | Manhwa18TX | manhwa18tx.com | 🟢 works | keiyoushi theme |  |
 | ManhwaBuddy | manhwabuddy.com | 🟢 works | keiyoushi theme |  |
@@ -201,7 +202,6 @@ Status:
 | Zazamanga | www.zazamanga.com | 🟢 works | keiyoushi theme |  |
 | Zinmanga.net | www.zinmanga.net | 🟢 works | keiyoushi theme |  |
 | 9Hentai | 9hentai.so | 🟡 partial | native (Otakio) | yes |
-| GEDE Comix | gedecomix.com | 🟡 partial | keiyoushi theme | yes |
 | Gourmet Scans | gourmetsupremacy.com | 🟡 partial | keiyoushi theme |  |
 | LinkManga | linkmanga.com | 🟡 partial | yuzono theme |  |
 | MadaraDex | madaradex.org | 🟡 partial | keiyoushi theme |  |
