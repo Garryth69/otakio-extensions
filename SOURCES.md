@@ -1,7 +1,7 @@
 # Sources
 
 Every source in the [Otakio extension repository](README.md), by language. Working sources come first.
-Last automated check: 2026-12-21.
+Last automated check: 2026-12-22.
 
 Status:
 - **🟢 works:** listing, chapters and pages tested;
@@ -44,7 +44,7 @@ Status:
 ## English
 
 <details>
-<summary>203 sources, 153 working</summary>
+<summary>203 sources, 150 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -102,7 +102,6 @@ Status:
 | HM2D | doujindistrict.com | 🟢 works | keiyoushi theme | yes |
 | Hunlight Comics | hunlightcomics.com | 🟢 works | keiyoushi theme |  |
 | Jinmangas | mangafree.info | 🟢 works | keiyoushi theme |  |
-| Kayn Scans | kaynscans.com | 🟢 works | keiyoushi theme |  |
 | Kensscan | kensscan.com | 🟢 works | keiyoushi theme |  |
 | KeroScans | keroscans.net | 🟢 works | native (Otakio) |  |
 | Kewn Scans | kewnscans.org | 🟢 works | keiyoushi theme |  |
@@ -113,7 +112,6 @@ Status:
 | KSGroupScans | ksgroupscans.com | 🟢 works | keiyoushi theme |  |
 | Kun Manga Online | www.kunmanga.online | 🟢 works | keiyoushi theme |  |
 | Lagoon Scans | lagoonscans.net | 🟢 works | keiyoushi theme |  |
-| LHTranslation | lhtranslation.net | 🟢 works | keiyoushi theme |  |
 | Lily Manga | lilymanga.net | 🟢 works | keiyoushi theme |  |
 | Lovesjane Scans | lovesjane.site | 🟢 works | keiyoushi theme |  |
 | Lua Scans | luacomic.org | 🟢 works | keiyoushi theme |  |
@@ -177,7 +175,6 @@ Status:
 | ReadManga18 | readmanga18.com | 🟢 works | keiyoushi theme | yes |
 | RitharScans | ritharscans.com | 🟢 works | keiyoushi theme |  |
 | RokariComics | rokaricomics.com | 🟢 works | keiyoushi theme |  |
-| Ruby Comics | rubycomics.net | 🟢 works | keiyoushi theme | yes |
 | Scythe Scans | scythescans.com | 🟢 works | keiyoushi theme |  |
 | Seinagi | reader.seinagi.org.es | 🟢 works | keiyoushi theme |  |
 | SeraphicDeviltry | seraphic-deviltry.com | 🟢 works | keiyoushi theme | yes |
@@ -203,6 +200,8 @@ Status:
 | Zinmanga.net | www.zinmanga.net | 🟢 works | keiyoushi theme |  |
 | 9Hentai | 9hentai.so | 🟡 partial | native (Otakio) | yes |
 | Gourmet Scans | gourmetsupremacy.com | 🟡 partial | keiyoushi theme |  |
+| Kayn Scans | kaynscans.com | 🟡 partial | keiyoushi theme |  |
+| LHTranslation | lhtranslation.net | 🟡 partial | keiyoushi theme |  |
 | LinkManga | linkmanga.com | 🟡 partial | yuzono theme |  |
 | MadaraDex | madaradex.org | 🟡 partial | keiyoushi theme |  |
 | Manga 18x | manga18x.net | 🟡 partial | keiyoushi theme | yes |
@@ -216,6 +215,7 @@ Status:
 | Read Solo Leveling Manga Manhwa Online | ww4.readsololeveling.org | 🟡 partial | keiyoushi theme |  |
 | Read Tokyo Ghoul Re & Tokyo Ghoul Manga Online | ww12.tokyoghoulre.com | 🟡 partial | keiyoushi theme |  |
 | Rose Squad Scans | rosesquadscans.aishiteru.org | 🟡 partial | keiyoushi theme | yes |
+| Ruby Comics | rubycomics.net | 🟡 partial | keiyoushi theme | yes |
 | TopManhua.net | topmanhua.net | 🟡 partial | keiyoushi theme |  |
 | Borat Scans | boratscans.com | 🔴 down | keiyoushi theme |  |
 | BrainRotComics | brainrotcomics.com | 🔴 down | keiyoushi theme |  |
@@ -257,7 +257,7 @@ Status:
 ## Portuguese (Brazil)
 
 <details>
-<summary>49 sources, 33 working</summary>
+<summary>49 sources, 32 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -289,7 +289,6 @@ Status:
 | Sagrado Império da Britannia | imperiodabritannia.net | 🟢 works | native (Otakio) |  |
 | Tankou Hentai | tankouhentai.com | 🟢 works | keiyoushi theme | yes |
 | Tia Manhwa | tiamanhwa.com | 🟢 works | keiyoushi theme | yes |
-| ToonBR | beta.toonbr.com | 🟢 works | native (Otakio) |  |
 | Traduções do Lipe | traducoesdolipe.blogspot.com | 🟢 works | keiyoushi theme |  |
 | Tsundoku Traduções | tsundoku.com.br | 🟢 works | keiyoushi theme |  |
 | Yaoi Fan Club | yaoifanclub.com | 🟢 works | keiyoushi theme |  |
@@ -309,6 +308,7 @@ Status:
 | Ninja Scan | ninjacomics.xyz | 🔴 down | keiyoushi theme |  |
 | Pink Sea Unicorn | psunicorn.com | 🔴 down | keiyoushi theme | yes |
 | Temaki mangás | temakimangas.blogspot.com | 🔴 down | keiyoushi theme | yes |
+| ToonBR | beta.toonbr.com | 🔴 down | native (Otakio) |  |
 | XXX Yaoi | 3xyaoi.com | 🔴 down | yuzono theme | yes |
 
 </details>
