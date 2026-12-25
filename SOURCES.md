@@ -1,7 +1,7 @@
 # Sources
 
 Every source in the [Otakio extension repository](README.md), by language. Working sources come first.
-Last automated check: 2026-12-24.
+Last automated check: 2026-12-25.
 
 Status:
 - **🟢 works:** listing, chapters and pages tested;
@@ -44,7 +44,7 @@ Status:
 ## English
 
 <details>
-<summary>203 sources, 149 working</summary>
+<summary>203 sources, 148 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -111,7 +111,6 @@ Status:
 | KokoMangas | kokomangas.com | 🟢 works | keiyoushi theme |  |
 | KSGroupScans | ksgroupscans.com | 🟢 works | keiyoushi theme |  |
 | Kun Manga Online | www.kunmanga.online | 🟢 works | keiyoushi theme |  |
-| Lagoon Scans | lagoonscans.net | 🟢 works | keiyoushi theme |  |
 | Lovesjane Scans | lovesjane.site | 🟢 works | keiyoushi theme |  |
 | Lua Scans | luacomic.org | 🟢 works | keiyoushi theme |  |
 | Luna Toons | lunatoons.net | 🟢 works | keiyoushi theme |  |
@@ -225,6 +224,7 @@ Status:
 | Grim Scans | grimscans.com | 🔴 down | keiyoushi theme |  |
 | Kaizen Scan | kaizenscan.com | 🔴 down | keiyoushi theme | yes |
 | KaliScan.org (unoriginal) | kaliscan.org | 🔴 down | keiyoushi theme |  |
+| Lagoon Scans | lagoonscans.net | 🔴 down | keiyoushi theme |  |
 | Lgbtics | lgbtics.com | 🔴 down | keiyoushi theme | yes |
 | Lily Manga | lilymanga.net | 🔴 down | keiyoushi theme |  |
 | Manga Trend | mangatrend.org | 🔴 down | keiyoushi theme |  |
@@ -316,7 +316,7 @@ Status:
 ## Spanish
 
 <details>
-<summary>57 sources, 41 working</summary>
+<summary>57 sources, 42 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -324,6 +324,7 @@ Status:
 | Cerberus Series | legionscans.com/wp | 🟢 works | keiyoushi theme |  |
 | Dark Room Fansub | lector-darkroomfansub.blogspot.com | 🟢 works | keiyoushi theme | yes |
 | Dat-Gar Scan | datgarscanlation.blogspot.com | 🟢 works | keiyoushi theme |  |
+| DoujinsHell | doujinshell.net | 🟢 works | keiyoushi theme | yes |
 | DragonTranslation.org | dragontranslation.org | 🟢 works | yuzono theme |  |
 | Hades no Fansub | lectorhades.latamtoon.com | 🟢 works | keiyoushi theme |  |
 | HeavenManga | heavenmanga.com | 🟢 works | native (Otakio) |  |
@@ -370,7 +371,6 @@ Status:
 | Bega Translation | begatranslation.com | 🔴 down | keiyoushi theme |  |
 | Bloom Scans | bloomscans.com | 🔴 down | keiyoushi theme |  |
 | BokugenTranslation | bokugents.com | 🔴 down | keiyoushi theme |  |
-| DoujinsHell | doujinshell.net | 🔴 down | keiyoushi theme | yes |
 | HOMOcdrs | hmcdrscan.site | 🔴 down | keiyoushi theme |  |
 | InfraFandub | infrafandub.com | 🔴 down | keiyoushi theme |  |
 | Mangas No Sekai | mangasnosekai.com | 🔴 down | keiyoushi theme |  |

@@ -32,9 +32,9 @@ tab offers it with one click.
 | Language | Sources | 🟢 working |
 |---|---:|---:|
 | [Multi-language](SOURCES.md#multi-language) | 19 | 15 |
-| [English](SOURCES.md#english) | 203 | 149 |
+| [English](SOURCES.md#english) | 203 | 148 |
 | [Portuguese (Brazil)](SOURCES.md#portuguese-brazil) | 49 | 32 |
-| [Spanish](SOURCES.md#spanish) | 57 | 41 |
+| [Spanish](SOURCES.md#spanish) | 57 | 42 |
 | [French](SOURCES.md#french) | 17 | 9 |
 | [German](SOURCES.md#german) | 2 | 2 |
 | [Italian](SOURCES.md#italian) | 13 | 10 |
