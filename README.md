@@ -31,17 +31,17 @@ tab offers it with one click.
 
 | Language | Sources | 🟢 working |
 |---|---:|---:|
-| [Multi-language](SOURCES.md#multi-language) | 19 | 15 |
+| [Multi-language](SOURCES.md#multi-language) | 19 | 16 |
 | [English](SOURCES.md#english) | 203 | 148 |
-| [Portuguese (Brazil)](SOURCES.md#portuguese-brazil) | 49 | 32 |
-| [Spanish](SOURCES.md#spanish) | 57 | 42 |
+| [Portuguese (Brazil)](SOURCES.md#portuguese-brazil) | 49 | 25 |
+| [Spanish](SOURCES.md#spanish) | 57 | 39 |
 | [French](SOURCES.md#french) | 17 | 9 |
 | [German](SOURCES.md#german) | 2 | 2 |
 | [Italian](SOURCES.md#italian) | 13 | 10 |
 | [Russian](SOURCES.md#russian) | 14 | 6 |
 | [Japanese](SOURCES.md#japanese) | 9 | 8 |
 | [Chinese](SOURCES.md#chinese) | 5 | 4 |
-| **Total** | **389** | **277** |
+| **Total** | **389** | **268** |
 
 **[Full list of sources, with site, status and type → SOURCES.md](SOURCES.md)**
 
