@@ -819,6 +819,16 @@
 "sample": "What’s wrong with this family?",
 "status": "partial"
 },
+"kei.en.mangablaze": {
+"chapters": 79,
+"checked": "2026-12-28",
+"image": "ok",
+"lastOk": "2026-12-28",
+"pages": 21,
+"popular": 20,
+"sample": "Kunon the Sorcerer Can See",
+"status": "ok"
+},
 "kei.en.mangabuddy": {
 "chapters": 150,
 "checked": "2026-12-28",
@@ -869,6 +879,16 @@
 "sample": "Stop Smoking",
 "status": "ok"
 },
+"kei.en.mangafree": {
+"chapters": 275,
+"checked": "2026-12-28",
+"image": "ok",
+"lastOk": "2026-12-28",
+"pages": 23,
+"popular": 10,
+"sample": "Jinx [UNCENSORED]",
+"status": "ok"
+},
 "kei.en.mangagg": {
 "chapters": 24,
 "checked": "2026-12-28",
@@ -880,14 +900,13 @@
 "status": "ok"
 },
 "kei.en.mangahot": {
-"chapters": 0,
+"chapters": 20,
 "checked": "2026-12-28",
-"deadSince": "2026-12-16",
-"lastOk": "2026-12-16",
+"lastOk": "2026-12-28",
 "pages": 0,
-"popular": 0,
-"site": "up",
-"status": "dead"
+"popular": 18,
+"sample": "Lookism: Prison Wars",
+"status": "partial"
 },
 "kei.en.mangaowlio": {
 "chapters": 321,
@@ -998,6 +1017,16 @@
 "popular": 0,
 "site": "cloudflare",
 "status": "dead"
+},
+"kei.en.manhuausunoriginal": {
+"chapters": 178,
+"checked": "2026-12-28",
+"image": "ok",
+"lastOk": "2026-12-28",
+"pages": 30,
+"popular": 12,
+"sample": "Full-Time Awakening",
+"status": "ok"
 },
 "kei.en.manhuazonghe": {
 "chapters": 0,
@@ -1161,6 +1190,16 @@
 "sample": "One Piece",
 "status": "ok"
 },
+"kei.en.manhwatoons": {
+"chapters": 105,
+"checked": "2026-12-28",
+"image": "ok",
+"lastOk": "2026-12-28",
+"pages": 19,
+"popular": 20,
+"sample": "Banging My Aunt",
+"status": "ok"
+},
 "kei.en.manhwatop": {
 "chapters": 63,
 "checked": "2026-12-28",
@@ -1221,6 +1260,16 @@
 "sample": "Teach Me First! (Uncensored)",
 "status": "ok"
 },
+"kei.en.novatoon": {
+"chapters": 17,
+"checked": "2026-12-28",
+"image": "ok",
+"lastOk": "2026-12-28",
+"pages": 11,
+"popular": 20,
+"sample": "Even If I Keep Spending, Money Keeps Piling Up",
+"status": "ok"
+},
 "kei.en.novelcrow": {
 "chapters": 0,
 "checked": "2026-12-28",
@@ -1249,6 +1298,16 @@
 "pages": 11,
 "popular": 7,
 "sample": "Too Many Losing Heroines!",
+"status": "ok"
+},
+"kei.en.nyraxmanga": {
+"chapters": 87,
+"checked": "2026-12-28",
+"image": "ok",
+"lastOk": "2026-12-28",
+"pages": 30,
+"popular": 32,
+"sample": "Cry, Even Better If You Beg",
 "status": "ok"
 },
 "kei.en.octopusmanga": {
@@ -1342,14 +1401,14 @@
 "status": "dead"
 },
 "kei.en.readattackontitanshingekinokyojinmanga": {
-"chapters": 144,
+"blocked": true,
+"chapters": 0,
 "checked": "2026-12-28",
-"image": "ok",
 "lastOk": "2026-12-28",
-"pages": 21,
+"pages": 0,
 "popular": 14,
 "sample": "Shingeki No Kyojin",
-"status": "ok"
+"status": "partial"
 },
 "kei.en.readberserkmanga": {
 "chapters": 405,
@@ -1362,23 +1421,24 @@
 "status": "ok"
 },
 "kei.en.readblackclovermangaonline": {
+"chapters": 90,
+"checked": "2026-12-28",
+"image": "ok",
+"lastOk": "2026-12-28",
+"pages": 1,
+"popular": 4,
+"sample": "Black Clover",
+"status": "ok"
+},
+"kei.en.readchainsawmanmangaonline": {
+"blocked": true,
 "chapters": 0,
 "checked": "2026-12-28",
 "lastOk": "2026-12-28",
 "pages": 0,
-"popular": 4,
-"sample": "Black Clover",
-"status": "partial"
-},
-"kei.en.readchainsawmanmangaonline": {
-"chapters": 232,
-"checked": "2026-12-28",
-"image": "ok",
-"lastOk": "2026-12-28",
-"pages": 28,
 "popular": 12,
 "sample": "Chainsaw Man",
-"status": "ok"
+"status": "partial"
 },
 "kei.en.readfairytailedenszeromangaonline": {
 "chapters": 294,
@@ -1391,15 +1451,14 @@
 "status": "ok"
 },
 "kei.en.readjujutsukaisenmangaonline": {
-"chapters": 277,
+"blocked": true,
+"chapters": 0,
 "checked": "2026-12-28",
-"image": "ok",
 "lastOk": "2026-12-28",
-"movedTo": "https://ww7.readjujutsukaisen.com",
-"pages": 22,
+"pages": 0,
 "popular": 8,
 "sample": "Jujutsu Kaisen",
-"status": "ok"
+"status": "partial"
 },
 "kei.en.readkingdommangaonline": {
 "blocked": true,
@@ -1793,7 +1852,7 @@
 "kei.en.yaoihub": {
 "chapters": 0,
 "checked": "2026-12-28",
-"deadSince": "2026-12-14",
+"deadSince": "2026-12-28",
 "pages": 0,
 "popular": 0,
 "site": "up",
@@ -1918,6 +1977,16 @@
 "pages": 66,
 "popular": 20,
 "sample": "Hattori-sensei no quiere tener novia",
+"status": "ok"
+},
+"kei.es.capibaracomic": {
+"chapters": 1,
+"checked": "2026-12-28",
+"image": "ok",
+"lastOk": "2026-12-28",
+"pages": 6,
+"popular": 20,
+"sample": "DESPEDIDO",
 "status": "ok"
 },
 "kei.es.cerberusseries": {
@@ -2494,6 +2563,16 @@
 "sample": "Nano Machine",
 "status": "ok"
 },
+"kei.it.beyondtheataraxia": {
+"chapters": 1,
+"checked": "2026-12-28",
+"image": "ok",
+"lastOk": "2026-12-28",
+"pages": 3,
+"popular": 20,
+"sample": "AoButa – Il compleanno di Tomoe Koga",
+"status": "ok"
+},
 "kei.it.ddtteam": {
 "chapters": 0,
 "checked": "2026-12-28",
@@ -2873,7 +2952,6 @@
 "checked": "2026-12-28",
 "image": "ok",
 "lastOk": "2026-12-28",
-"movedTo": "https://inka.noveltraduz.com",
 "pages": 3,
 "popular": 20,
 "sample": "Supervisor Access",

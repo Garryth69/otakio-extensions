@@ -2,10 +2,10 @@
 Engines.MangaCatalog {
 	id = "KEI_ENREADBLACKCLOVERMANGAONLINE",
 	name = "Read Black Clover Manga Online",
-	baseUrl = "https://ww10.readblackclover.com",
+	baseUrl = "https://readblackclover.com",
 	lang = "en",
-	version = 1,
+	version = 2,
 	nsfw = false,
 	extension = "kei.en.readblackclovermangaonline",
-	sourceList = {{"Black Clover", "https://ww10.readblackclover.com/manga/black-clover/"}, {"Fan Colored", "https://ww10.readblackclover.com/manga/black-clover-colored/"}, {"Hungry Joker", "https://ww10.readblackclover.com/manga/hungry-joker/"}, {"Gaiden", "https://ww10.readblackclover.com/manga/black-clover-gaiden-quartet-knights/"}},
+	sourceList = {{"Black Clover", "https://readblackclover.com/manga/black-clover/"}, {"Fan Colored", "https://readblackclover.com/manga/black-clover-colored/"}, {"Hungry Joker", "https://readblackclover.com/manga/hungry-joker/"}, {"Gaiden", "https://readblackclover.com/manga/black-clover-gaiden-quartet-knights/"}},
 }

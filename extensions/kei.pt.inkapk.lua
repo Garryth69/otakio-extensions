@@ -2,9 +2,9 @@
 Engines.Madara {
 	id = "KEI_PTBRINKAPK",
 	name = "Inkapk",
-	baseUrl = "https://inkapk.net",
+	baseUrl = "https://inka.noveltraduz.com",
 	lang = "pt-BR",
-	version = 4,
+	version = 5,
 	nsfw = true,
 	extension = "kei.pt.inkapk",
 	mangaSubString = "obras",

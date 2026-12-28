@@ -2,9 +2,9 @@
 Engines.MangaReader {
 	id = "KEI_JAJMANGA",
 	name = "Jmanga",
-	baseUrl = "https://jmanga.cloud",
+	baseUrl = "https://jmanga.review",
 	lang = "ja",
-	version = 10,
+	version = 11,
 	nsfw = false,
 	extension = "kei.ja.jmanga",
 	ajaxPath = "/json/chapter?mode=vertical&id=%s",

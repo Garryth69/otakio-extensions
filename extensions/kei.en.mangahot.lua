@@ -2,9 +2,9 @@
 Engines.Madara {
 	id = "KEI_ENMANGAHOT",
 	name = "MangaHot",
-	baseUrl = "https://mangahot.org",
+	baseUrl = "https://mangafast.to",
 	lang = "en",
-	version = 2,
+	version = 3,
 	nsfw = true,
 	extension = "kei.en.mangahot",
 }

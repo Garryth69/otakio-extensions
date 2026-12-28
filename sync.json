@@ -1,9 +1,41 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-28",
  "moved": [
   {
-   "id": "kei.en.manhwatoon",
-   "to": "https://www.manhwatoon.com"
+   "id": "kei.en.readattackontitanshingekinokyojinmanga",
+   "to": "https://ww13.readsnk.com"
+  },
+  {
+   "id": "kei.en.readblackclovermangaonline",
+   "to": "https://readblackclover.com"
+  },
+  {
+   "id": "kei.en.readchainsawmanmangaonline",
+   "to": "https://ww7.readchainsawman.com"
+  },
+  {
+   "id": "kei.en.readjujutsukaisenmangaonline",
+   "to": "https://ww7.readjujutsukaisen.com"
+  },
+  {
+   "id": "kei.en.readsololevelingmangamanhwaonline",
+   "to": "https://ww5.readsololeveling.org"
+  },
+  {
+   "id": "kei.en.yaoihub",
+   "to": "https://yaoihub.me"
+  },
+  {
+   "id": "kei.pt.inkapk",
+   "to": "https://inka.noveltraduz.com"
+  },
+  {
+   "id": "kei.ja.jmanga",
+   "to": "https://jmanga.review"
+  },
+  {
+   "id": "kei.en.mangahot",
+   "to": "https://mangafast.to"
   }
  ],
  "removed": [],
@@ -21,6 +53,10 @@
    "reason": "removed upstream"
   },
   {
+   "id": "kei.en.manhuaus",
+   "reason": "removed upstream"
+  },
+  {
    "id": "kei.en.manhuazonghe",
    "reason": "removed upstream"
   },
@@ -30,6 +66,10 @@
   },
   {
    "id": "kei.en.manhwanex",
+   "reason": "removed upstream"
+  },
+  {
+   "id": "kei.en.rizzcomic",
    "reason": "removed upstream"
   },
   {
@@ -67,19 +107,55 @@
  ],
  "deferred": [],
  "kept": [],
- "added": [],
- "updated": [
+ "added": [
   {
-   "id": "kei.all.allporncomicsco",
-   "name": "AllPornComics.co",
-   "from": "dead",
-   "to": "ok"
+   "id": "kei.en.mangablaze",
+   "name": "MangaBlaze",
+   "lang": "en",
+   "baseUrl": "https://mangablaze.com"
   },
   {
-   "id": "kei.en.gedecomix",
-   "name": "GEDE Comix",
-   "from": "partial",
-   "to": "ok"
+   "id": "kei.en.mangafree",
+   "name": "Eggplants",
+   "lang": "en",
+   "baseUrl": "https://eggplants.net"
+  },
+  {
+   "id": "kei.en.manhuausunoriginal",
+   "name": "ManhuaUS (Unoriginal)",
+   "lang": "en",
+   "baseUrl": "https://manhuaus.club"
+  },
+  {
+   "id": "kei.en.manhwatoons",
+   "name": "Manhwa Toons",
+   "lang": "en",
+   "baseUrl": "https://www.manhwatoons.com"
+  },
+  {
+   "id": "kei.en.novatoon",
+   "name": "Novatoon",
+   "lang": "en",
+   "baseUrl": "https://novatoon.com"
+  },
+  {
+   "id": "kei.en.nyraxmanga",
+   "name": "Nyrax Manga",
+   "lang": "en",
+   "baseUrl": "https://nyraxmanga.com"
+  },
+  {
+   "id": "kei.es.capibaracomic",
+   "name": "Capibara Comic",
+   "lang": "es",
+   "baseUrl": "https://capibaracomic.com"
+  },
+  {
+   "id": "kei.it.beyondtheataraxia",
+   "name": "Beyond The Ataraxia",
+   "lang": "it",
+   "baseUrl": "https://www.beyondtheataraxia.com"
   }
- ]
+ ],
+ "updated": []
 }
