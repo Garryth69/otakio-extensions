@@ -1,7 +1,7 @@
 # Sources
 
 Every source in the [Otakio extension repository](README.md), by language. Working sources come first.
-Last automated check: 2026-12-28.
+Last automated check: 2026-12-29.
 
 Status:
 - **🟢 works:** listing, chapters and pages tested;
@@ -44,7 +44,7 @@ Status:
 ## English
 
 <details>
-<summary>209 sources, 151 working</summary>
+<summary>209 sources, 153 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -170,8 +170,10 @@ Status:
 | Petrotechsociety | www.petrotechsociety.org | 🟢 works | keiyoushi theme | yes |
 | Pornhwaz | www.pornhwaz.com | 🟢 works | keiyoushi theme | yes |
 | Rackus | rackusreads.com | 🟢 works | keiyoushi theme |  |
+| Read Attack on Titan Shingeki no Kyojin Manga | ww13.readsnk.com | 🟢 works | keiyoushi theme |  |
 | Read Berserk Manga | readberserk.com | 🟢 works | keiyoushi theme |  |
 | Read Black Clover Manga Online | readblackclover.com | 🟢 works | keiyoushi theme |  |
+| Read Chainsaw Man Manga Online | ww7.readchainsawman.com | 🟢 works | keiyoushi theme | yes |
 | Read Fairy Tail & Edens Zero Manga Online | ww9.readfairytail.com | 🟢 works | keiyoushi theme |  |
 | ReadManga18 | readmanga18.com | 🟢 works | keiyoushi theme | yes |
 | RitharScans | ritharscans.com | 🟢 works | keiyoushi theme |  |
@@ -209,8 +211,6 @@ Status:
 | MangaHot | mangafast.to | 🟡 partial | keiyoushi theme | yes |
 | Manhwa Comics | manhwacomics.com | 🟡 partial | keiyoushi theme | yes |
 | Manhwatop | manhwatop.com | 🟡 partial | keiyoushi theme |  |
-| Read Attack on Titan Shingeki no Kyojin Manga | ww13.readsnk.com | 🟡 partial | keiyoushi theme |  |
-| Read Chainsaw Man Manga Online | ww7.readchainsawman.com | 🟡 partial | keiyoushi theme | yes |
 | Read Jujutsu Kaisen Manga Online | ww7.readjujutsukaisen.com | 🟡 partial | keiyoushi theme |  |
 | Read Kingdom Manga Online | ww6.readkingdom.com | 🟡 partial | keiyoushi theme |  |
 | Read Nanatsu no Taizai 7 Deadly Sins Manga Online | ww8.read7deadlysins.com | 🟡 partial | keiyoushi theme |  |
@@ -263,12 +263,13 @@ Status:
 ## Portuguese (Brazil)
 
 <details>
-<summary>49 sources, 31 working</summary>
+<summary>49 sources, 32 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
 | Acervo Hentai | acervohentai.com | 🟢 works | keiyoushi theme | yes |
 | Amuy | apenasmaisumyaoi.com | 🟢 works | keiyoushi theme |  |
+| Apenas Uma Fã | apenasuma-fa.blogspot.com | 🟢 works | keiyoushi theme |  |
 | Arthur Scan | arthurscan.xyz | 🟢 works | keiyoushi theme |  |
 | Boruto Explorer | leitor.borutoexplorer.com.br | 🟢 works | keiyoushi theme |  |
 | Café com Yaoi | cafecomyaoi.com.br | 🟢 works | keiyoushi theme |  |
@@ -298,7 +299,6 @@ Status:
 | Tsundoku Traduções | tsundoku.com.br | 🟢 works | keiyoushi theme |  |
 | Yaoi Fan Club | yaoifanclub.com | 🟢 works | keiyoushi theme |  |
 | Yuri on Air | yurionair.top | 🟢 works | keiyoushi theme |  |
-| Apenas Uma Fã | apenasuma-fa.blogspot.com | 🟡 partial | keiyoushi theme |  |
 | Blitz Toons | blitztoons.com | 🟡 partial | native (Otakio) |  |
 | FlowerManga.net | flowermangas.net | 🟡 partial | keiyoushi theme |  |
 | Hunters Scan | readhunters.xyz | 🟡 partial | keiyoushi theme |  |
