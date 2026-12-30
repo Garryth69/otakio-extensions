@@ -1,7 +1,7 @@
 # Sources
 
 Every source in the [Otakio extension repository](README.md), by language. Working sources come first.
-Last automated check: 2026-12-29.
+Last automated check: 2026-12-30.
 
 Status:
 - **🟢 works:** listing, chapters and pages tested;
@@ -44,7 +44,7 @@ Status:
 ## English
 
 <details>
-<summary>209 sources, 153 working</summary>
+<summary>209 sources, 152 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -62,7 +62,6 @@ Status:
 | Athrea Scans | athreascans.com | 🟢 works | keiyoushi theme |  |
 | Battle In 5 Seconds After Meeting | www.deatte5.com | 🟢 works | keiyoushi theme |  |
 | Bun Manga | bunmanga.com | 🟢 works | keiyoushi theme |  |
-| CartoonPorn | cartoonporn.to | 🟢 works | keiyoushi theme | yes |
 | Character Design References | characterdesignreferences.com | 🟢 works | native (Otakio) |  |
 | Chikari | chikari.moe | 🟢 works | native (Otakio) |  |
 | Cocomic | cocomic.co | 🟢 works | keiyoushi theme |  |
@@ -202,6 +201,7 @@ Status:
 | Zazamanga | www.zazamanga.com | 🟢 works | keiyoushi theme |  |
 | Zinmanga.net | www.zinmanga.net | 🟢 works | keiyoushi theme |  |
 | 9Hentai | 9hentai.so | 🟡 partial | native (Otakio) | yes |
+| CartoonPorn | cartoonporn.to | 🟡 partial | keiyoushi theme | yes |
 | Gourmet Scans | gourmetsupremacy.com | 🟡 partial | keiyoushi theme |  |
 | Kayn Scans | kaynscans.com | 🟡 partial | keiyoushi theme |  |
 | LHTranslation | lhtranslation.net | 🟡 partial | keiyoushi theme |  |
@@ -322,7 +322,7 @@ Status:
 ## Spanish
 
 <details>
-<summary>58 sources, 43 working</summary>
+<summary>58 sources, 41 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
@@ -341,7 +341,6 @@ Status:
 | Inmortal Scan | scan-inmortal.com | 🟢 works | keiyoushi theme |  |
 | Inventario Oculto | inventariooculto.com | 🟢 works | keiyoushi theme |  |
 | JenTranslation | jentranslation11.blogspot.com | 🟢 works | keiyoushi theme | yes |
-| Kazoku Den | www.kazokuden.com | 🟢 works | keiyoushi theme |  |
 | Kokkokutei Scan KT | kokkokuteisukyankt.blogspot.com | 🟢 works | keiyoushi theme |  |
 | LeerCapitulo | www.leercapitulo.co | 🟢 works | native (Otakio) |  |
 | LeerManhwas | leermanhwas.com | 🟢 works | keiyoushi theme | yes |
@@ -367,12 +366,12 @@ Status:
 | TopComicPorno | topcomicporno.com | 🟢 works | keiyoushi theme | yes |
 | Uchuujin Projects | uchuujinmangas.com | 🟢 works | keiyoushi theme |  |
 | UnderTranslations | undertranslations.com | 🟢 works | keiyoushi theme |  |
-| VerComicsPorno | vercomicsporno.xxx | 🟢 works | native (Otakio) | yes |
 | ZonaTMO | zonatmo.to | 🟢 works | native (Otakio) |  |
 | ApollComics | apollcomics.es | 🟡 partial | keiyoushi theme | yes |
 | Asia Lotus | asialotuss.com | 🟡 partial | keiyoushi theme | yes |
 | Mundo Manhwa | mundomanhwa.com | 🟡 partial | keiyoushi theme | yes |
 | TopComicPorno.net | topcomicporno.net | 🟡 partial | keiyoushi theme | yes |
+| VerComicsPorno | vercomicsporno.xxx | 🟡 partial | native (Otakio) | yes |
 | Yuri-Online | yuri-online.com | 🟡 partial | keiyoushi theme |  |
 | BarManga | archiviumbar.com | 🔴 down | keiyoushi theme |  |
 | Bega Translation | begatranslation.com | 🔴 down | keiyoushi theme |  |
@@ -380,6 +379,7 @@ Status:
 | BokugenTranslation | bokugents.com | 🔴 down | keiyoushi theme |  |
 | HOMOcdrs | hmcdrscan.site | 🔴 down | keiyoushi theme |  |
 | InfraFandub | infrafandub.com | 🔴 down | keiyoushi theme |  |
+| Kazoku Den | www.kazokuden.com | 🔴 down | keiyoushi theme |  |
 | Mangas No Sekai | mangasnosekai.com | 🔴 down | keiyoushi theme |  |
 | Manhwa-Latino | manhwa-latino.com | 🔴 down | keiyoushi theme |  |
 | Toon-es | toon-es.com | 🔴 down | keiyoushi theme | yes |
@@ -496,14 +496,14 @@ Status:
 ## Chinese
 
 <details>
-<summary>5 sources, 4 working</summary>
+<summary>5 sources, 3 working</summary>
 
 | Source | Site | Status | Type | 18+ |
 |---|---|---|---|:---:|
 | Terra Historicus | comic.hypergryph.com | 🟢 works | native (Otakio) |  |
 | 咚漫 (Dongman Manhua) | www.dongmanmanhua.cn | 🟢 works | native (Otakio) |  |
-| 崩坏3 (Honkai Impact 3rd) | comic.bh3.com | 🟢 works | native (Otakio) |  |
 | 瓜子漫画 (Guazi Manhua) | www.guazimanhua.com | 🟢 works | native (Otakio) |  |
+| 崩坏3 (Honkai Impact 3rd) | comic.bh3.com | 🔴 down | native (Otakio) |  |
 | 巴卡漫画 | miwumh.com | 🔴 down | keiyoushi theme | yes |
 
 </details>
